@@ -422,8 +422,8 @@
   },
   "corpus": {
     "projects": 102,
-    "sessions": 476,
-    "steps": 29166
+    "sessions": 477,
+    "steps": 29202
   },
   "dismissedMerges": [],
   "dismissedReviews": [],
@@ -730,17 +730,17 @@
       "to": "N007"
     },
     {
-      "count": 81,
+      "count": 82,
       "from": "N001",
       "medianGapMs": 0,
-      "sessions": 68,
+      "sessions": 69,
       "to": "N035"
     },
     {
-      "count": 81,
+      "count": 82,
       "from": "N035",
-      "medianGapMs": 3119,
-      "sessions": 54,
+      "medianGapMs": 3348,
+      "sessions": 55,
       "to": "N042"
     },
     {
@@ -961,11 +961,25 @@
       "to": "N004"
     },
     {
+      "count": 43,
+      "from": "N035",
+      "medianGapMs": 6268,
+      "sessions": 32,
+      "to": "N040"
+    },
+    {
       "count": 42,
       "from": "N007",
       "medianGapMs": 13642,
       "sessions": 26,
       "to": "N040"
+    },
+    {
+      "count": 42,
+      "from": "N040",
+      "medianGapMs": 4795,
+      "sessions": 29,
+      "to": "N035"
     },
     {
       "count": 41,
@@ -982,11 +996,11 @@
       "to": "N007"
     },
     {
-      "count": 40,
-      "from": "N035",
-      "medianGapMs": 5888,
-      "sessions": 31,
-      "to": "N040"
+      "count": 41,
+      "from": "N042",
+      "medianGapMs": 0,
+      "sessions": 27,
+      "to": "N035"
     },
     {
       "count": 40,
@@ -996,25 +1010,11 @@
       "to": "N007"
     },
     {
-      "count": 40,
-      "from": "N042",
-      "medianGapMs": 0,
-      "sessions": 26,
-      "to": "N035"
-    },
-    {
       "count": 39,
       "from": "N003",
       "medianGapMs": 14747,
       "sessions": 24,
       "to": "N040"
-    },
-    {
-      "count": 39,
-      "from": "N040",
-      "medianGapMs": 4196,
-      "sessions": 28,
-      "to": "N035"
     },
     {
       "count": 38,
@@ -8992,6 +8992,11 @@
           "distinctSessions": 282,
           "occurrences": 1158,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 283,
+          "occurrences": 1159,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [
@@ -9033,16 +9038,16 @@
       ],
       "stats": {
         "betweenness": 0.221,
-        "buildScore": 50049021,
+        "buildScore": 50054551,
         "correctionRate": 0.045,
         "crossProject": true,
         "distinctProjects": 64,
-        "distinctSessions": 282,
-        "frictionMassMs": 40990189,
+        "distinctSessions": 283,
+        "frictionMassMs": 40994718,
         "medianElapsedMs": 7346,
-        "occurrences": 1158,
+        "occurrences": 1159,
         "retryDepth": 1,
-        "weightedDegree": 1052
+        "weightedDegree": 1053
       },
       "status": "new",
       "summary": "A request lands and the first action is fetching deferred tool schemas, 450 times across 35 projects at a 12s median. The fetch is a fixed per-session cost that precedes the real work.",
@@ -9148,6 +9153,11 @@
           "distinctSessions": 198,
           "occurrences": 2029,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 198,
+          "occurrences": 2029,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -9304,6 +9314,11 @@
           "distinctSessions": 224,
           "occurrences": 2852,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 224,
+          "occurrences": 2852,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -9462,6 +9477,11 @@
           "distinctSessions": 187,
           "occurrences": 2345,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 187,
+          "occurrences": 2345,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -9634,6 +9654,11 @@
           "distinctSessions": 129,
           "occurrences": 483,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 129,
+          "occurrences": 483,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -9767,6 +9792,11 @@
           "distinctSessions": 137,
           "occurrences": 1342,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 137,
+          "occurrences": 1342,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [
@@ -9929,6 +9959,11 @@
           "distinctSessions": 143,
           "occurrences": 1033,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 143,
+          "occurrences": 1033,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10070,6 +10105,11 @@
           "distinctSessions": 54,
           "occurrences": 60,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 54,
+          "occurrences": 60,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10200,6 +10240,11 @@
           "distinctSessions": 156,
           "occurrences": 851,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 156,
+          "occurrences": 851,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10345,6 +10390,11 @@
           "distinctSessions": 123,
           "occurrences": 575,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 123,
+          "occurrences": 575,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10487,6 +10537,11 @@
           "distinctSessions": 97,
           "occurrences": 1418,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 97,
+          "occurrences": 1418,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10639,6 +10694,11 @@
           "distinctSessions": 144,
           "occurrences": 588,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 144,
+          "occurrences": 588,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10774,6 +10834,11 @@
           "distinctSessions": 35,
           "occurrences": 268,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 35,
+          "occurrences": 268,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -10905,6 +10970,11 @@
           "distinctSessions": 79,
           "occurrences": 199,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 79,
+          "occurrences": 199,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11040,6 +11110,11 @@
           "distinctSessions": 123,
           "occurrences": 1123,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 123,
+          "occurrences": 1123,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11182,6 +11257,11 @@
           "distinctSessions": 90,
           "occurrences": 225,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 90,
+          "occurrences": 225,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11315,6 +11395,11 @@
           "distinctSessions": 95,
           "occurrences": 289,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 95,
+          "occurrences": 289,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11447,6 +11532,11 @@
           "distinctSessions": 41,
           "occurrences": 176,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 41,
+          "occurrences": 176,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11577,6 +11667,11 @@
           "distinctSessions": 106,
           "occurrences": 328,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 106,
+          "occurrences": 328,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11712,6 +11807,11 @@
           "distinctSessions": 112,
           "occurrences": 395,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 112,
+          "occurrences": 395,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [
@@ -11850,6 +11950,11 @@
           "distinctSessions": 68,
           "occurrences": 136,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 68,
+          "occurrences": 136,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -11980,6 +12085,11 @@
           "distinctSessions": 25,
           "occurrences": 26,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 25,
+          "occurrences": 26,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12111,6 +12221,11 @@
           "distinctSessions": 74,
           "occurrences": 156,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 74,
+          "occurrences": 156,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12243,6 +12358,11 @@
           "distinctSessions": 36,
           "occurrences": 56,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 36,
+          "occurrences": 56,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12372,6 +12492,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12500,6 +12625,11 @@
           "distinctSessions": 90,
           "occurrences": 294,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 90,
+          "occurrences": 294,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12632,6 +12762,11 @@
           "distinctSessions": 29,
           "occurrences": 146,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 29,
+          "occurrences": 146,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12763,6 +12898,11 @@
           "distinctSessions": 56,
           "occurrences": 450,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 56,
+          "occurrences": 450,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -12897,6 +13037,11 @@
           "distinctSessions": 22,
           "occurrences": 199,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 22,
+          "occurrences": 199,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13024,6 +13169,11 @@
           "distinctSessions": 51,
           "occurrences": 107,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 51,
+          "occurrences": 107,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13153,6 +13303,11 @@
           "distinctSessions": 11,
           "occurrences": 156,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 11,
+          "occurrences": 156,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13280,6 +13435,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13409,6 +13569,11 @@
           "distinctSessions": 92,
           "occurrences": 750,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 93,
+          "occurrences": 778,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13431,16 +13596,16 @@
       ],
       "stats": {
         "betweenness": 0.011,
-        "buildScore": 10207628,
-        "correctionRate": 0.108,
+        "buildScore": 10987830,
+        "correctionRate": 0.106,
         "crossProject": true,
         "distinctProjects": 30,
-        "distinctSessions": 92,
-        "frictionMassMs": 10096566,
-        "medianElapsedMs": 2560,
-        "occurrences": 750,
+        "distinctSessions": 93,
+        "frictionMassMs": 10868279,
+        "medianElapsedMs": 2510,
+        "occurrences": 778,
         "retryDepth": 10,
-        "weightedDegree": 564
+        "weightedDegree": 573
       },
       "status": "new",
       "summary": "Deferred Slack tool schemas are fetched and then Slack is called in streaks up to 7, 52 times across 10 projects. Same preload gap as Linear and Fireflies.",
@@ -13546,6 +13711,11 @@
           "distinctSessions": 21,
           "occurrences": 39,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 21,
+          "occurrences": 39,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13675,6 +13845,11 @@
           "distinctSessions": 41,
           "occurrences": 199,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 41,
+          "occurrences": 199,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13807,6 +13982,11 @@
           "distinctSessions": 39,
           "occurrences": 227,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 39,
+          "occurrences": 227,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13931,6 +14111,11 @@
           "distinctSessions": 119,
           "occurrences": 2377,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 119,
+          "occurrences": 2377,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -13973,7 +14158,7 @@
         "medianElapsedMs": 5393,
         "occurrences": 2377,
         "retryDepth": 71,
-        "weightedDegree": 733
+        "weightedDegree": 739
       },
       "status": "new",
       "summary": null,
@@ -14074,6 +14259,11 @@
           "distinctSessions": 49,
           "occurrences": 61,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 49,
+          "occurrences": 61,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14197,6 +14387,11 @@
           "distinctSessions": 57,
           "occurrences": 119,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 58,
+          "occurrences": 121,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14211,16 +14406,16 @@
       ],
       "stats": {
         "betweenness": 0.001,
-        "buildScore": 13365728,
-        "correctionRate": 0.269,
+        "buildScore": 13703048,
+        "correctionRate": 0.264,
         "crossProject": true,
         "distinctProjects": 24,
-        "distinctSessions": 57,
-        "frictionMassMs": 13352376,
-        "medianElapsedMs": 164904,
-        "occurrences": 119,
+        "distinctSessions": 58,
+        "frictionMassMs": 13689359,
+        "medianElapsedMs": 166959,
+        "occurrences": 121,
         "retryDepth": 1,
-        "weightedDegree": 177
+        "weightedDegree": 179
       },
       "status": "new",
       "summary": null,
@@ -14321,6 +14516,11 @@
           "distinctSessions": 45,
           "occurrences": 103,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 45,
+          "occurrences": 103,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14445,6 +14645,11 @@
           "distinctSessions": 34,
           "occurrences": 63,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 34,
+          "occurrences": 63,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14569,6 +14774,11 @@
           "distinctSessions": 44,
           "occurrences": 55,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 44,
+          "occurrences": 55,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14693,6 +14903,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14818,6 +15033,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -14941,6 +15161,11 @@
           "distinctSessions": 33,
           "occurrences": 38,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 33,
+          "occurrences": 38,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15064,6 +15289,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15187,6 +15417,11 @@
           "distinctSessions": 24,
           "occurrences": 35,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 24,
+          "occurrences": 35,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15305,6 +15540,11 @@
           "distinctSessions": 33,
           "occurrences": 38,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 33,
+          "occurrences": 38,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15423,6 +15663,11 @@
           "distinctSessions": 24,
           "occurrences": 34,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 24,
+          "occurrences": 34,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15541,6 +15786,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15639,6 +15889,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15723,6 +15978,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15803,6 +16063,11 @@
           "distinctSessions": 25,
           "occurrences": 27,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 25,
+          "occurrences": 27,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15884,6 +16149,11 @@
           "distinctSessions": 21,
           "occurrences": 28,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 21,
+          "occurrences": 28,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15947,6 +16217,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-11-24"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-11-25"
         }
       ],
       "mergedFrom": [],
@@ -15990,7 +16265,7 @@
     ],
     "run": "2026-09-14"
   },
-  "run": "2026-11-24",
+  "run": "2026-11-25",
   "runs": [
     {
       "run": "2026-09-14",
@@ -16067,6 +16342,10 @@
     {
       "run": "2026-11-24",
       "sessions": 476
+    },
+    {
+      "run": "2026-11-25",
+      "sessions": 477
     }
   ],
   "similarity": [
