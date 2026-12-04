@@ -34,6 +34,7 @@
     "M0C2EA": "N055",
     "M0C3A3": "N002",
     "M0C96A": "N006",
+    "M0CAEC": "N063",
     "M0CB0A": "N029",
     "M0CB7B": "N037",
     "M0CCB4": "N001",
@@ -58,6 +59,7 @@
     "M147DA": "N022",
     "M1487F": "N007",
     "M14D89": "N017",
+    "M14F5D": "N009",
     "M15019": "N055",
     "M15B37": "N006",
     "M15BBF": "N004",
@@ -65,6 +67,7 @@
     "M16200": "N004",
     "M172BD": "N030",
     "M1801E": "N030",
+    "M182AF": "N063",
     "M1904A": "N011",
     "M192D2": "N028",
     "M19A33": "N004",
@@ -79,6 +82,7 @@
     "M20424": "N002",
     "M207B6": "N023",
     "M21472": "N040",
+    "M21B73": "N066",
     "M22F5A": "N028",
     "M2327F": "N003",
     "M23978": "N006",
@@ -101,6 +105,7 @@
     "M2FBEA": "N041",
     "M3014F": "N020",
     "M306FE": "N035",
+    "M307C4": "N011",
     "M30963": "N011",
     "M30A26": "N035",
     "M30F10": "N003",
@@ -109,6 +114,7 @@
     "M34180": "N038",
     "M3420B": "N048",
     "M35720": "N003",
+    "M35910": "N062",
     "M3705B": "N040",
     "M37269": "N044",
     "M3796E": "N002",
@@ -155,6 +161,7 @@
     "M4D878": "N007",
     "M4EB84": "N002",
     "M4EF8B": "N011",
+    "M4F6C2": "N063",
     "M50CF3": "N008",
     "M5136C": "N011",
     "M51424": "N007",
@@ -184,6 +191,7 @@
     "M5C33A": "N023",
     "M5C663": "N006",
     "M5C862": "N004",
+    "M5D424": "N063",
     "M5DEE1": "N002",
     "M5ED14": "N009",
     "M5F5EE": "N003",
@@ -204,6 +212,7 @@
     "M64634": "N040",
     "M64A2B": "N015",
     "M64CB4": "N001",
+    "M66E11": "N062",
     "M67A02": "N001",
     "M67D81": "N002",
     "M68CE3": "N042",
@@ -226,6 +235,7 @@
     "M73DC8": "N014",
     "M7435B": "N020",
     "M754AA": "N011",
+    "M7557F": "N063",
     "M75BBA": "N010",
     "M75C56": "N001",
     "M76429": "N040",
@@ -236,6 +246,7 @@
     "M78DE2": "N004",
     "M7A0E9": "N004",
     "M7A5A1": "N053",
+    "M7AB3A": "N011",
     "M7AC87": "N040",
     "M7B317": "N003",
     "M7B591": "N013",
@@ -251,6 +262,7 @@
     "M820B0": "N004",
     "M829AC": "N004",
     "M82BA9": "N016",
+    "M84D79": "N065",
     "M87831": "N012",
     "M87DEF": "N004",
     "M87FCF": "N035",
@@ -268,6 +280,7 @@
     "M8FCE7": "N006",
     "M8FD55": "N006",
     "M8FD5C": "N003",
+    "M8FE31": "N064",
     "M9120D": "N006",
     "M916DD": "N006",
     "M92E45": "N001",
@@ -331,6 +344,7 @@
     "MB8615": "N023",
     "MB8A1E": "N011",
     "MB93EC": "N006",
+    "MBAC8E": "N062",
     "MBBD8C": "N004",
     "MBCD89": "N022",
     "MBCF0E": "N006",
@@ -386,14 +400,17 @@
     "MD83CB": "N015",
     "MD8E66": "N006",
     "MD8F0A": "N009",
+    "MDA21A": "N011",
     "MDA4CC": "N035",
     "MDA856": "N009",
     "MDA993": "N004",
     "MDAD75": "N042",
     "MDB4A4": "N005",
+    "MDC08A": "N062",
     "MDC7BF": "N042",
     "MDDF1F": "N011",
     "MDE474": "N011",
+    "MDEE91": "N011",
     "MDFB7D": "N004",
     "ME05BB": "N009",
     "ME0AF3": "N004",
@@ -415,6 +432,7 @@
     "MEDD16": "N010",
     "MEF129": "N006",
     "MEFA34": "N005",
+    "MEFEDF": "N061",
     "MF0661": "N040",
     "MF15C8": "N015",
     "MF1C24": "N001",
@@ -439,46 +457,46 @@
     "MFFE0F": "N010"
   },
   "corpus": {
-    "projects": 107,
-    "sessions": 542,
-    "steps": 34939
+    "projects": 111,
+    "sessions": 559,
+    "steps": 36706
   },
   "dismissedMerges": [],
   "dismissedReviews": [],
   "flow": [
     {
-      "count": 436,
+      "count": 444,
       "from": "N009",
       "medianGapMs": 0,
-      "sessions": 169,
+      "sessions": 172,
       "to": "N002"
     },
     {
-      "count": 414,
+      "count": 420,
       "from": "N002",
       "medianGapMs": 0,
-      "sessions": 152,
+      "sessions": 155,
       "to": "N009"
     },
     {
-      "count": 366,
+      "count": 369,
+      "from": "N003",
+      "medianGapMs": 0,
+      "sessions": 133,
+      "to": "N009"
+    },
+    {
+      "count": 368,
       "from": "N007",
       "medianGapMs": 0,
-      "sessions": 103,
+      "sessions": 104,
       "to": "N006"
     },
     {
-      "count": 360,
-      "from": "N003",
-      "medianGapMs": 0,
-      "sessions": 131,
-      "to": "N009"
-    },
-    {
-      "count": 321,
+      "count": 331,
       "from": "N009",
       "medianGapMs": 0,
-      "sessions": 128,
+      "sessions": 132,
       "to": "N003"
     },
     {
@@ -496,6 +514,13 @@
       "to": "N004"
     },
     {
+      "count": 258,
+      "from": "N041",
+      "medianGapMs": 0,
+      "sessions": 73,
+      "to": "N030"
+    },
+    {
       "count": 249,
       "from": "N007",
       "medianGapMs": 0,
@@ -503,24 +528,17 @@
       "to": "N010"
     },
     {
-      "count": 241,
-      "from": "N041",
-      "medianGapMs": 0,
-      "sessions": 64,
-      "to": "N030"
-    },
-    {
-      "count": 240,
+      "count": 242,
       "from": "N006",
       "medianGapMs": 9431,
-      "sessions": 80,
+      "sessions": 81,
       "to": "N007"
     },
     {
-      "count": 220,
+      "count": 221,
       "from": "N003",
       "medianGapMs": 0,
-      "sessions": 78,
+      "sessions": 79,
       "to": "N028"
     },
     {
@@ -531,39 +549,74 @@
       "to": "N007"
     },
     {
-      "count": 182,
+      "count": 183,
       "from": "N007",
       "medianGapMs": 0,
-      "sessions": 99,
+      "sessions": 100,
       "to": "N012"
     },
     {
-      "count": 177,
+      "count": 183,
       "from": "N019",
       "medianGapMs": 0,
-      "sessions": 94,
+      "sessions": 99,
       "to": "N015"
     },
     {
-      "count": 170,
+      "count": 183,
+      "from": "N041",
+      "medianGapMs": 0,
+      "sessions": 19,
+      "to": "N062"
+    },
+    {
+      "count": 177,
       "from": "N003",
       "medianGapMs": 0,
-      "sessions": 85,
+      "sessions": 89,
       "to": "N019"
     },
     {
-      "count": 166,
+      "count": 175,
+      "from": "N011",
+      "medianGapMs": 0,
+      "sessions": 51,
+      "to": "N041"
+    },
+    {
+      "count": 170,
+      "from": "N015",
+      "medianGapMs": 0,
+      "sessions": 83,
+      "to": "N019"
+    },
+    {
+      "count": 170,
+      "from": "N030",
+      "medianGapMs": 0,
+      "sessions": 74,
+      "to": "N041"
+    },
+    {
+      "count": 167,
       "from": "N017",
       "medianGapMs": 0,
-      "sessions": 85,
+      "sessions": 86,
       "to": "N007"
     },
     {
-      "count": 165,
-      "from": "N015",
+      "count": 164,
+      "from": "N019",
       "medianGapMs": 0,
-      "sessions": 80,
-      "to": "N019"
+      "sessions": 93,
+      "to": "N003"
+    },
+    {
+      "count": 164,
+      "from": "N035",
+      "medianGapMs": 0,
+      "sessions": 83,
+      "to": "N042"
     },
     {
       "count": 161,
@@ -573,25 +626,32 @@
       "to": "N017"
     },
     {
-      "count": 158,
-      "from": "N019",
+      "count": 156,
+      "from": "N004",
       "medianGapMs": 0,
-      "sessions": 89,
-      "to": "N003"
+      "sessions": 44,
+      "to": "N059"
     },
     {
-      "count": 156,
+      "count": 151,
+      "from": "N059",
+      "medianGapMs": 0,
+      "sessions": 59,
+      "to": "N004"
+    },
+    {
+      "count": 149,
       "from": "N030",
       "medianGapMs": 0,
-      "sessions": 63,
-      "to": "N041"
+      "sessions": 39,
+      "to": "N011"
     },
     {
-      "count": 153,
-      "from": "N035",
+      "count": 148,
+      "from": "N062",
       "medianGapMs": 0,
-      "sessions": 78,
-      "to": "N042"
+      "sessions": 22,
+      "to": "N041"
     },
     {
       "count": 145,
@@ -609,31 +669,17 @@
     },
     {
       "count": 143,
-      "from": "N006",
-      "medianGapMs": 25362,
-      "sessions": 64,
-      "to": "N003"
-    },
-    {
-      "count": 143,
       "from": "N028",
       "medianGapMs": 0,
       "sessions": 85,
       "to": "N003"
     },
     {
-      "count": 138,
-      "from": "N004",
-      "medianGapMs": 0,
-      "sessions": 39,
-      "to": "N059"
-    },
-    {
-      "count": 135,
-      "from": "N059",
-      "medianGapMs": 0,
-      "sessions": 53,
-      "to": "N004"
+      "count": 141,
+      "from": "N006",
+      "medianGapMs": 25102,
+      "sessions": 63,
+      "to": "N003"
     },
     {
       "count": 132,
@@ -643,39 +689,39 @@
       "to": "N015"
     },
     {
-      "count": 124,
+      "count": 125,
       "from": "N002",
       "medianGapMs": 0,
-      "sessions": 81,
+      "sessions": 82,
       "to": "N003"
     },
     {
-      "count": 124,
+      "count": 125,
       "from": "N006",
-      "medianGapMs": 28905,
-      "sessions": 65,
+      "medianGapMs": 28506,
+      "sessions": 66,
       "to": "N002"
     },
     {
-      "count": 123,
-      "from": "N011",
-      "medianGapMs": 0,
-      "sessions": 40,
-      "to": "N041"
-    },
-    {
-      "count": 117,
+      "count": 119,
       "from": "N002",
       "medianGapMs": 0,
-      "sessions": 69,
+      "sessions": 70,
       "to": "N016"
     },
     {
-      "count": 116,
+      "count": 117,
       "from": "N016",
       "medianGapMs": 0,
-      "sessions": 70,
+      "sessions": 71,
       "to": "N002"
+    },
+    {
+      "count": 115,
+      "from": "N015",
+      "medianGapMs": 0,
+      "sessions": 66,
+      "to": "N023"
     },
     {
       "count": 114,
@@ -692,18 +738,18 @@
       "to": "N037"
     },
     {
-      "count": 112,
-      "from": "N015",
+      "count": 113,
+      "from": "N016",
       "medianGapMs": 0,
-      "sessions": 64,
-      "to": "N023"
+      "sessions": 78,
+      "to": "N007"
     },
     {
       "count": 112,
-      "from": "N016",
+      "from": "N041",
       "medianGapMs": 0,
-      "sessions": 77,
-      "to": "N007"
+      "sessions": 18,
+      "to": "N063"
     },
     {
       "count": 111,
@@ -741,11 +787,18 @@
       "to": "N007"
     },
     {
-      "count": 104,
-      "from": "N030",
+      "count": 105,
+      "from": "N002",
       "medianGapMs": 0,
-      "sessions": 29,
-      "to": "N011"
+      "sessions": 44,
+      "to": "N020"
+    },
+    {
+      "count": 104,
+      "from": "N020",
+      "medianGapMs": 19791,
+      "sessions": 55,
+      "to": "N002"
     },
     {
       "count": 103,
@@ -755,46 +808,67 @@
       "to": "N002"
     },
     {
-      "count": 101,
-      "from": "N002",
+      "count": 98,
+      "from": "N042",
       "medianGapMs": 0,
-      "sessions": 42,
-      "to": "N020"
+      "sessions": 57,
+      "to": "N035"
     },
     {
-      "count": 101,
-      "from": "N020",
-      "medianGapMs": 18071,
-      "sessions": 54,
-      "to": "N002"
-    },
-    {
-      "count": 96,
+      "count": 97,
       "from": "N002",
       "medianGapMs": 0,
-      "sessions": 64,
+      "sessions": 65,
       "to": "N006"
     },
     {
-      "count": 95,
+      "count": 97,
       "from": "N004",
-      "medianGapMs": 11703,
-      "sessions": 67,
+      "medianGapMs": 11647,
+      "sessions": 69,
       "to": "N003"
     },
     {
       "count": 95,
-      "from": "N042",
+      "from": "N001",
       "medianGapMs": 0,
-      "sessions": 55,
+      "sessions": 79,
+      "to": "N035"
+    },
+    {
+      "count": 94,
+      "from": "N062",
+      "medianGapMs": 0,
+      "sessions": 19,
       "to": "N035"
     },
     {
       "count": 93,
-      "from": "N001",
+      "from": "N003",
       "medianGapMs": 0,
-      "sessions": 77,
-      "to": "N035"
+      "sessions": 35,
+      "to": "N061"
+    },
+    {
+      "count": 93,
+      "from": "N061",
+      "medianGapMs": 0,
+      "sessions": 35,
+      "to": "N041"
+    },
+    {
+      "count": 92,
+      "from": "N011",
+      "medianGapMs": 0,
+      "sessions": 40,
+      "to": "N030"
+    },
+    {
+      "count": 92,
+      "from": "N023",
+      "medianGapMs": 0,
+      "sessions": 66,
+      "to": "N002"
     },
     {
       "count": 91,
@@ -802,13 +876,6 @@
       "medianGapMs": 0,
       "sessions": 36,
       "to": "N044"
-    },
-    {
-      "count": 89,
-      "from": "N023",
-      "medianGapMs": 0,
-      "sessions": 64,
-      "to": "N002"
     },
     {
       "count": 86,
@@ -854,8 +921,8 @@
     },
     {
       "count": 78,
-      "from": "N003",
-      "medianGapMs": 0,
+      "from": "N041",
+      "medianGapMs": 51,
       "sessions": 28,
       "to": "N061"
     },
@@ -864,7 +931,7 @@
       "from": "N061",
       "medianGapMs": 0,
       "sessions": 28,
-      "to": "N041"
+      "to": "N003"
     },
     {
       "count": 77,
@@ -881,18 +948,32 @@
       "to": "N014"
     },
     {
-      "count": 73,
+      "count": 74,
       "from": "N001",
       "medianGapMs": 0,
-      "sessions": 57,
+      "sessions": 58,
       "to": "N045"
     },
     {
-      "count": 73,
+      "count": 74,
       "from": "N045",
       "medianGapMs": 0,
-      "sessions": 57,
+      "sessions": 58,
       "to": "N040"
+    },
+    {
+      "count": 73,
+      "from": "N041",
+      "medianGapMs": 2517,
+      "sessions": 19,
+      "to": "N040"
+    },
+    {
+      "count": 72,
+      "from": "N004",
+      "medianGapMs": 7506,
+      "sessions": 57,
+      "to": "N015"
     },
     {
       "count": 72,
@@ -902,11 +983,11 @@
       "to": "N002"
     },
     {
-      "count": 71,
-      "from": "N011",
+      "count": 72,
+      "from": "N059",
       "medianGapMs": 0,
-      "sessions": 31,
-      "to": "N030"
+      "sessions": 44,
+      "to": "N035"
     },
     {
       "count": 69,
@@ -917,24 +998,31 @@
     },
     {
       "count": 68,
-      "from": "N004",
-      "medianGapMs": 7988,
-      "sessions": 54,
-      "to": "N015"
-    },
-    {
-      "count": 67,
       "from": "N007",
-      "medianGapMs": 16737,
-      "sessions": 42,
+      "medianGapMs": 17554,
+      "sessions": 43,
       "to": "N020"
     },
     {
-      "count": 66,
+      "count": 67,
+      "from": "N035",
+      "medianGapMs": 0,
+      "sessions": 48,
+      "to": "N059"
+    },
+    {
+      "count": 67,
       "from": "N040",
-      "medianGapMs": 48188,
-      "sessions": 41,
+      "medianGapMs": 47281,
+      "sessions": 42,
       "to": "N003"
+    },
+    {
+      "count": 66,
+      "from": "N041",
+      "medianGapMs": 188,
+      "sessions": 40,
+      "to": "N011"
     },
     {
       "count": 66,
@@ -942,20 +1030,6 @@
       "medianGapMs": 0,
       "sessions": 36,
       "to": "N006"
-    },
-    {
-      "count": 65,
-      "from": "N041",
-      "medianGapMs": 51,
-      "sessions": 22,
-      "to": "N061"
-    },
-    {
-      "count": 65,
-      "from": "N061",
-      "medianGapMs": 0,
-      "sessions": 22,
-      "to": "N003"
     },
     {
       "count": 64,
@@ -973,24 +1047,24 @@
     },
     {
       "count": 64,
-      "from": "N059",
+      "from": "N035",
       "medianGapMs": 0,
-      "sessions": 39,
-      "to": "N035"
+      "sessions": 38,
+      "to": "N060"
     },
     {
       "count": 61,
-      "from": "N035",
+      "from": "N029",
       "medianGapMs": 0,
-      "sessions": 44,
-      "to": "N059"
+      "sessions": 20,
+      "to": "N002"
     },
     {
       "count": 60,
-      "from": "N029",
+      "from": "N063",
       "medianGapMs": 0,
-      "sessions": 19,
-      "to": "N002"
+      "sessions": 18,
+      "to": "N004"
     },
     {
       "count": 59,
@@ -1001,10 +1075,24 @@
     },
     {
       "count": 59,
-      "from": "N041",
-      "medianGapMs": 1122,
-      "sessions": 11,
-      "to": "N035"
+      "from": "N035",
+      "medianGapMs": 0,
+      "sessions": 19,
+      "to": "N062"
+    },
+    {
+      "count": 58,
+      "from": "N006",
+      "medianGapMs": 36304,
+      "sessions": 40,
+      "to": "N020"
+    },
+    {
+      "count": 57,
+      "from": "N004",
+      "medianGapMs": 34,
+      "sessions": 43,
+      "to": "N055"
     },
     {
       "count": 57,
@@ -1015,17 +1103,31 @@
     },
     {
       "count": 57,
-      "from": "N035",
-      "medianGapMs": 0,
-      "sessions": 33,
-      "to": "N060"
+      "from": "N015",
+      "medianGapMs": 8489,
+      "sessions": 25,
+      "to": "N041"
     },
     {
-      "count": 56,
-      "from": "N006",
-      "medianGapMs": 32662,
-      "sessions": 39,
-      "to": "N020"
+      "count": 57,
+      "from": "N040",
+      "medianGapMs": 6304,
+      "sessions": 18,
+      "to": "N041"
+    },
+    {
+      "count": 57,
+      "from": "N041",
+      "medianGapMs": 0,
+      "sessions": 13,
+      "to": "N064"
+    },
+    {
+      "count": 57,
+      "from": "N064",
+      "medianGapMs": 0,
+      "sessions": 13,
+      "to": "N041"
     },
     {
       "count": 56,
@@ -1036,24 +1138,10 @@
     },
     {
       "count": 56,
-      "from": "N041",
-      "medianGapMs": 0,
-      "sessions": 11,
-      "to": "N062"
-    },
-    {
-      "count": 56,
       "from": "N043",
       "medianGapMs": 0,
       "sessions": 37,
       "to": "N003"
-    },
-    {
-      "count": 56,
-      "from": "N062",
-      "medianGapMs": 0,
-      "sessions": 11,
-      "to": "N041"
     },
     {
       "count": 55,
@@ -1071,13 +1159,6 @@
     },
     {
       "count": 54,
-      "from": "N004",
-      "medianGapMs": 145,
-      "sessions": 41,
-      "to": "N055"
-    },
-    {
-      "count": 54,
       "from": "N012",
       "medianGapMs": 0,
       "sessions": 41,
@@ -1085,44 +1166,44 @@
     },
     {
       "count": 54,
-      "from": "N041",
-      "medianGapMs": 4487,
-      "sessions": 15,
-      "to": "N040"
-    },
-    {
-      "count": 53,
-      "from": "N041",
-      "medianGapMs": 1168,
-      "sessions": 34,
-      "to": "N011"
-    },
-    {
-      "count": 52,
       "from": "N040",
-      "medianGapMs": 3524,
-      "sessions": 37,
+      "medianGapMs": 2452,
+      "sessions": 39,
       "to": "N035"
     },
     {
-      "count": 49,
+      "count": 53,
       "from": "N035",
-      "medianGapMs": 4888,
-      "sessions": 38,
+      "medianGapMs": 4204,
+      "sessions": 41,
       "to": "N040"
     },
     {
-      "count": 48,
+      "count": 52,
+      "from": "N063",
+      "medianGapMs": 0,
+      "sessions": 14,
+      "to": "N041"
+    },
+    {
+      "count": 51,
       "from": "N055",
       "medianGapMs": 0,
-      "sessions": 37,
+      "sessions": 39,
       "to": "N004"
     },
     {
-      "count": 47,
+      "count": 50,
+      "from": "N041",
+      "medianGapMs": 5913,
+      "sessions": 30,
+      "to": "N002"
+    },
+    {
+      "count": 48,
       "from": "N007",
-      "medianGapMs": 9836,
-      "sessions": 29,
+      "medianGapMs": 10965,
+      "sessions": 30,
       "to": "N040"
     },
     {
@@ -1133,18 +1214,18 @@
       "to": "N003"
     },
     {
-      "count": 47,
-      "from": "N015",
-      "medianGapMs": 8614,
-      "sessions": 19,
-      "to": "N041"
-    },
-    {
       "count": 46,
       "from": "N003",
       "medianGapMs": 9974,
       "sessions": 29,
       "to": "N040"
+    },
+    {
+      "count": 46,
+      "from": "N040",
+      "medianGapMs": 17744,
+      "sessions": 30,
+      "to": "N007"
     },
     {
       "count": 45,
@@ -1155,9 +1236,23 @@
     },
     {
       "count": 45,
-      "from": "N040",
-      "medianGapMs": 18463,
-      "sessions": 29,
+      "from": "N007",
+      "medianGapMs": 15655,
+      "sessions": 22,
+      "to": "N041"
+    },
+    {
+      "count": 44,
+      "from": "N002",
+      "medianGapMs": 1067,
+      "sessions": 22,
+      "to": "N011"
+    },
+    {
+      "count": 44,
+      "from": "N004",
+      "medianGapMs": 14648,
+      "sessions": 37,
       "to": "N007"
     },
     {
@@ -1168,18 +1263,18 @@
       "to": "N002"
     },
     {
-      "count": 43,
-      "from": "N004",
-      "medianGapMs": 14773,
-      "sessions": 36,
-      "to": "N007"
+      "count": 44,
+      "from": "N030",
+      "medianGapMs": 0,
+      "sessions": 21,
+      "to": "N003"
     },
     {
       "count": 43,
-      "from": "N030",
-      "medianGapMs": 0,
-      "sessions": 20,
-      "to": "N003"
+      "from": "N004",
+      "medianGapMs": 2619,
+      "sessions": 34,
+      "to": "N018"
     },
     {
       "count": 43,
@@ -1189,13 +1284,6 @@
       "to": "N001"
     },
     {
-      "count": 42,
-      "from": "N002",
-      "medianGapMs": 0,
-      "sessions": 20,
-      "to": "N011"
-    },
-    {
       "count": 41,
       "from": "N002",
       "medianGapMs": 0,
@@ -1203,24 +1291,17 @@
       "to": "N048"
     },
     {
-      "count": 40,
-      "from": "N007",
-      "medianGapMs": 15902,
-      "sessions": 19,
-      "to": "N041"
+      "count": 41,
+      "from": "N002",
+      "medianGapMs": 0,
+      "sessions": 28,
+      "to": "N066"
     },
     {
-      "count": 40,
-      "from": "N035",
-      "medianGapMs": 4571,
-      "sessions": 12,
-      "to": "N041"
-    },
-    {
-      "count": 40,
-      "from": "N040",
-      "medianGapMs": 8030,
-      "sessions": 12,
+      "count": 41,
+      "from": "N066",
+      "medianGapMs": 0,
+      "sessions": 28,
       "to": "N041"
     },
     {
@@ -1232,13 +1313,6 @@
     },
     {
       "count": 39,
-      "from": "N004",
-      "medianGapMs": 3525,
-      "sessions": 30,
-      "to": "N018"
-    },
-    {
-      "count": 39,
       "from": "N007",
       "medianGapMs": 18900,
       "sessions": 26,
@@ -1246,17 +1320,24 @@
     },
     {
       "count": 38,
-      "from": "N002",
-      "medianGapMs": 20067,
-      "sessions": 25,
-      "to": "N041"
-    },
-    {
-      "count": 38,
       "from": "N015",
       "medianGapMs": 0,
       "sessions": 33,
       "to": "N051"
+    },
+    {
+      "count": 38,
+      "from": "N020",
+      "medianGapMs": 0,
+      "sessions": 27,
+      "to": "N050"
+    },
+    {
+      "count": 38,
+      "from": "N050",
+      "medianGapMs": 0,
+      "sessions": 27,
+      "to": "N006"
     },
     {
       "count": 37,
@@ -1267,17 +1348,17 @@
     },
     {
       "count": 37,
-      "from": "N020",
-      "medianGapMs": 0,
-      "sessions": 26,
-      "to": "N050"
+      "from": "N035",
+      "medianGapMs": 616,
+      "sessions": 30,
+      "to": "N018"
     },
     {
       "count": 37,
-      "from": "N050",
-      "medianGapMs": 0,
-      "sessions": 26,
-      "to": "N006"
+      "from": "N038",
+      "medianGapMs": 6137,
+      "sessions": 24,
+      "to": "N003"
     },
     {
       "count": 36,
@@ -1288,10 +1369,10 @@
     },
     {
       "count": 36,
-      "from": "N038",
-      "medianGapMs": 6263,
-      "sessions": 23,
-      "to": "N003"
+      "from": "N040",
+      "medianGapMs": 26021,
+      "sessions": 30,
+      "to": "N002"
     },
     {
       "count": 35,
@@ -1302,6 +1383,20 @@
     },
     {
       "count": 35,
+      "from": "N020",
+      "medianGapMs": 29484,
+      "sessions": 14,
+      "to": "N011"
+    },
+    {
+      "count": 35,
+      "from": "N028",
+      "medianGapMs": 0,
+      "sessions": 27,
+      "to": "N017"
+    },
+    {
+      "count": 35,
       "from": "N030",
       "medianGapMs": 0,
       "sessions": 14,
@@ -1309,17 +1404,10 @@
     },
     {
       "count": 35,
-      "from": "N040",
-      "medianGapMs": 25809,
-      "sessions": 29,
-      "to": "N002"
-    },
-    {
-      "count": 35,
       "from": "N041",
-      "medianGapMs": 6019,
-      "sessions": 22,
-      "to": "N002"
+      "medianGapMs": 3992,
+      "sessions": 17,
+      "to": "N007"
     },
     {
       "count": 34,
@@ -1330,24 +1418,24 @@
     },
     {
       "count": 34,
-      "from": "N028",
-      "medianGapMs": 0,
-      "sessions": 26,
-      "to": "N017"
+      "from": "N004",
+      "medianGapMs": 5756,
+      "sessions": 14,
+      "to": "N041"
     },
     {
       "count": 34,
-      "from": "N035",
-      "medianGapMs": 1029,
+      "from": "N018",
+      "medianGapMs": 3896,
       "sessions": 27,
-      "to": "N018"
+      "to": "N035"
     },
     {
       "count": 33,
       "from": "N020",
-      "medianGapMs": 29484,
-      "sessions": 12,
-      "to": "N011"
+      "medianGapMs": 12939,
+      "sessions": 24,
+      "to": "N007"
     },
     {
       "count": 32,
@@ -1365,10 +1453,17 @@
     },
     {
       "count": 32,
-      "from": "N020",
-      "medianGapMs": 12410,
-      "sessions": 23,
-      "to": "N007"
+      "from": "N040",
+      "medianGapMs": 71615,
+      "sessions": 24,
+      "to": "N011"
+    },
+    {
+      "count": 31,
+      "from": "N001",
+      "medianGapMs": 2445,
+      "sessions": 20,
+      "to": "N031"
     },
     {
       "count": 31,
@@ -1379,24 +1474,17 @@
     },
     {
       "count": 31,
-      "from": "N040",
-      "medianGapMs": 73226,
-      "sessions": 23,
-      "to": "N011"
-    },
-    {
-      "count": 31,
       "from": "N041",
-      "medianGapMs": 4207,
+      "medianGapMs": 3648,
       "sessions": 14,
-      "to": "N007"
+      "to": "N015"
     },
     {
       "count": 30,
-      "from": "N001",
-      "medianGapMs": 2500,
-      "sessions": 19,
-      "to": "N031"
+      "from": "N011",
+      "medianGapMs": 0,
+      "sessions": 18,
+      "to": "N029"
     },
     {
       "count": 30,
@@ -1449,31 +1537,10 @@
     },
     {
       "count": 29,
-      "from": "N011",
-      "medianGapMs": 0,
-      "sessions": 17,
-      "to": "N029"
-    },
-    {
-      "count": 29,
-      "from": "N018",
-      "medianGapMs": 4101,
-      "sessions": 23,
-      "to": "N035"
-    },
-    {
-      "count": 29,
       "from": "N022",
       "medianGapMs": 0,
       "sessions": 28,
       "to": "N002"
-    },
-    {
-      "count": 29,
-      "from": "N041",
-      "medianGapMs": 2901,
-      "sessions": 11,
-      "to": "N004"
     },
     {
       "count": 28,
@@ -1481,6 +1548,13 @@
       "medianGapMs": 45137,
       "sessions": 19,
       "to": "N007"
+    },
+    {
+      "count": 28,
+      "from": "N004",
+      "medianGapMs": 1650,
+      "sessions": 25,
+      "to": "N040"
     },
     {
       "count": 28,
@@ -1505,6 +1579,13 @@
     },
     {
       "count": 28,
+      "from": "N040",
+      "medianGapMs": 13868,
+      "sessions": 19,
+      "to": "N006"
+    },
+    {
+      "count": 28,
       "from": "N049",
       "medianGapMs": 0,
       "sessions": 25,
@@ -1526,6 +1607,13 @@
     },
     {
       "count": 27,
+      "from": "N035",
+      "medianGapMs": 5130,
+      "sessions": 22,
+      "to": "N015"
+    },
+    {
+      "count": 27,
       "from": "N056",
       "medianGapMs": 0,
       "sessions": 25,
@@ -1540,17 +1628,17 @@
     },
     {
       "count": 26,
-      "from": "N004",
-      "medianGapMs": 15945,
-      "sessions": 20,
-      "to": "N006"
+      "from": "N003",
+      "medianGapMs": 116507,
+      "sessions": 23,
+      "to": "N011"
     },
     {
       "count": 26,
       "from": "N004",
-      "medianGapMs": 1927,
-      "sessions": 23,
-      "to": "N040"
+      "medianGapMs": 15945,
+      "sessions": 20,
+      "to": "N006"
     },
     {
       "count": 26,
@@ -1568,6 +1656,13 @@
     },
     {
       "count": 26,
+      "from": "N006",
+      "medianGapMs": 17843,
+      "sessions": 20,
+      "to": "N040"
+    },
+    {
+      "count": 26,
       "from": "N011",
       "medianGapMs": 205041,
       "sessions": 24,
@@ -1575,17 +1670,17 @@
     },
     {
       "count": 26,
+      "from": "N030",
+      "medianGapMs": 0,
+      "sessions": 14,
+      "to": "N015"
+    },
+    {
+      "count": 26,
       "from": "N033",
       "medianGapMs": 14665,
       "sessions": 11,
       "to": "N007"
-    },
-    {
-      "count": 26,
-      "from": "N041",
-      "medianGapMs": 3634,
-      "sessions": 11,
-      "to": "N015"
     },
     {
       "count": 26,
@@ -1603,45 +1698,10 @@
     },
     {
       "count": 25,
-      "from": "N003",
-      "medianGapMs": 113576,
-      "sessions": 22,
-      "to": "N011"
-    },
-    {
-      "count": 25,
-      "from": "N006",
-      "medianGapMs": 18341,
-      "sessions": 19,
-      "to": "N040"
-    },
-    {
-      "count": 25,
       "from": "N007",
       "medianGapMs": 25451,
       "sessions": 21,
       "to": "N011"
-    },
-    {
-      "count": 25,
-      "from": "N030",
-      "medianGapMs": 0,
-      "sessions": 13,
-      "to": "N015"
-    },
-    {
-      "count": 25,
-      "from": "N035",
-      "medianGapMs": 5181,
-      "sessions": 20,
-      "to": "N015"
-    },
-    {
-      "count": 25,
-      "from": "N040",
-      "medianGapMs": 13343,
-      "sessions": 18,
-      "to": "N006"
     },
     {
       "count": 25,
@@ -1694,6 +1754,20 @@
     },
     {
       "count": 23,
+      "from": "N035",
+      "medianGapMs": 10926,
+      "sessions": 19,
+      "to": "N003"
+    },
+    {
+      "count": 23,
+      "from": "N040",
+      "medianGapMs": 5041,
+      "sessions": 19,
+      "to": "N004"
+    },
+    {
+      "count": 23,
       "from": "N055",
       "medianGapMs": 0,
       "sessions": 19,
@@ -1719,13 +1793,6 @@
       "medianGapMs": 0,
       "sessions": 22,
       "to": "N002"
-    },
-    {
-      "count": 22,
-      "from": "N035",
-      "medianGapMs": 11447,
-      "sessions": 18,
-      "to": "N003"
     },
     {
       "count": 21,
@@ -1778,10 +1845,10 @@
     },
     {
       "count": 19,
-      "from": "N004",
-      "medianGapMs": 5755,
-      "sessions": 11,
-      "to": "N041"
+      "from": "N003",
+      "medianGapMs": 540205,
+      "sessions": 18,
+      "to": "N015"
     },
     {
       "count": 19,
@@ -1806,6 +1873,13 @@
     },
     {
       "count": 19,
+      "from": "N020",
+      "medianGapMs": 5441,
+      "sessions": 8,
+      "to": "N041"
+    },
+    {
+      "count": 19,
       "from": "N033",
       "medianGapMs": 16643,
       "sessions": 6,
@@ -1820,17 +1894,17 @@
     },
     {
       "count": 19,
-      "from": "N040",
-      "medianGapMs": 6901,
-      "sessions": 18,
-      "to": "N004"
+      "from": "N035",
+      "medianGapMs": 6668,
+      "sessions": 19,
+      "to": "N007"
     },
     {
-      "count": 18,
-      "from": "N003",
-      "medianGapMs": 580885,
-      "sessions": 17,
-      "to": "N015"
+      "count": 19,
+      "from": "N041",
+      "medianGapMs": 1899,
+      "sessions": 8,
+      "to": "N018"
     },
     {
       "count": 18,
@@ -1855,10 +1929,10 @@
     },
     {
       "count": 18,
-      "from": "N035",
-      "medianGapMs": 6516,
-      "sessions": 18,
-      "to": "N007"
+      "from": "N013",
+      "medianGapMs": 1075,
+      "sessions": 15,
+      "to": "N040"
     },
     {
       "count": 18,
@@ -1883,6 +1957,13 @@
     },
     {
       "count": 17,
+      "from": "N002",
+      "medianGapMs": 0,
+      "sessions": 14,
+      "to": "N034"
+    },
+    {
+      "count": 17,
       "from": "N003",
       "medianGapMs": 86743,
       "sessions": 14,
@@ -1897,17 +1978,17 @@
     },
     {
       "count": 17,
-      "from": "N013",
-      "medianGapMs": 1152,
-      "sessions": 14,
-      "to": "N040"
-    },
-    {
-      "count": 17,
       "from": "N015",
       "medianGapMs": 45356,
       "sessions": 14,
       "to": "N003"
+    },
+    {
+      "count": 17,
+      "from": "N018",
+      "medianGapMs": 9812,
+      "sessions": 15,
+      "to": "N006"
     },
     {
       "count": 17,
@@ -1926,16 +2007,30 @@
     {
       "count": 17,
       "from": "N040",
+      "medianGapMs": 1000,
+      "sessions": 14,
+      "to": "N018"
+    },
+    {
+      "count": 17,
+      "from": "N040",
       "medianGapMs": 3510,
       "sessions": 13,
       "to": "N013"
     },
     {
-      "count": 16,
-      "from": "N002",
-      "medianGapMs": 0,
+      "count": 17,
+      "from": "N041",
+      "medianGapMs": 7409,
+      "sessions": 12,
+      "to": "N003"
+    },
+    {
+      "count": 17,
+      "from": "N060",
+      "medianGapMs": 352,
       "sessions": 13,
-      "to": "N034"
+      "to": "N004"
     },
     {
       "count": 16,
@@ -1950,6 +2045,13 @@
       "medianGapMs": 19029,
       "sessions": 14,
       "to": "N038"
+    },
+    {
+      "count": 16,
+      "from": "N004",
+      "medianGapMs": 172732,
+      "sessions": 14,
+      "to": "N011"
     },
     {
       "count": 16,
@@ -1975,16 +2077,9 @@
     {
       "count": 16,
       "from": "N018",
-      "medianGapMs": 10203,
-      "sessions": 14,
-      "to": "N006"
-    },
-    {
-      "count": 16,
-      "from": "N040",
-      "medianGapMs": 1024,
-      "sessions": 13,
-      "to": "N018"
+      "medianGapMs": 7062,
+      "sessions": 7,
+      "to": "N041"
     },
     {
       "count": 15,
@@ -2023,6 +2118,13 @@
     },
     {
       "count": 15,
+      "from": "N041",
+      "medianGapMs": 6552,
+      "sessions": 5,
+      "to": "N020"
+    },
+    {
+      "count": 15,
       "from": "N042",
       "medianGapMs": 0,
       "sessions": 15,
@@ -2051,6 +2153,13 @@
     },
     {
       "count": 14,
+      "from": "N002",
+      "medianGapMs": 7680,
+      "sessions": 11,
+      "to": "N041"
+    },
+    {
+      "count": 14,
       "from": "N003",
       "medianGapMs": 421977,
       "sessions": 14,
@@ -2062,6 +2171,13 @@
       "medianGapMs": 210387,
       "sessions": 14,
       "to": "N020"
+    },
+    {
+      "count": 14,
+      "from": "N003",
+      "medianGapMs": 9714,
+      "sessions": 10,
+      "to": "N041"
     },
     {
       "count": 14,
@@ -2141,13 +2257,6 @@
       "to": "N002"
     },
     {
-      "count": 14,
-      "from": "N060",
-      "medianGapMs": 399,
-      "sessions": 10,
-      "to": "N004"
-    },
-    {
       "count": 13,
       "from": "N001",
       "medianGapMs": 4553,
@@ -2157,9 +2266,16 @@
     {
       "count": 13,
       "from": "N004",
-      "medianGapMs": 207181,
+      "medianGapMs": 8083,
       "sessions": 12,
-      "to": "N011"
+      "to": "N035"
+    },
+    {
+      "count": 13,
+      "from": "N006",
+      "medianGapMs": 18625,
+      "sessions": 11,
+      "to": "N041"
     },
     {
       "count": 13,
@@ -2170,17 +2286,24 @@
     },
     {
       "count": 13,
-      "from": "N020",
-      "medianGapMs": 6529,
-      "sessions": 6,
-      "to": "N041"
+      "from": "N018",
+      "medianGapMs": 1897,
+      "sessions": 11,
+      "to": "N040"
     },
     {
       "count": 13,
-      "from": "N041",
-      "medianGapMs": 1899,
-      "sessions": 4,
-      "to": "N018"
+      "from": "N031",
+      "medianGapMs": 97283,
+      "sessions": 9,
+      "to": "N001"
+    },
+    {
+      "count": 13,
+      "from": "N042",
+      "medianGapMs": 0,
+      "sessions": 10,
+      "to": "N011"
     },
     {
       "count": 12,
@@ -2191,10 +2314,10 @@
     },
     {
       "count": 12,
-      "from": "N005",
-      "medianGapMs": 127,
-      "sessions": 12,
-      "to": "N003"
+      "from": "N003",
+      "medianGapMs": 118703,
+      "sessions": 8,
+      "to": "N030"
     },
     {
       "count": 12,
@@ -2219,10 +2342,10 @@
     },
     {
       "count": 12,
-      "from": "N018",
-      "medianGapMs": 3582,
+      "from": "N015",
+      "medianGapMs": 53054,
       "sessions": 10,
-      "to": "N040"
+      "to": "N011"
     },
     {
       "count": 12,
@@ -2275,17 +2398,17 @@
     },
     {
       "count": 11,
-      "from": "N003",
-      "medianGapMs": 116880,
+      "from": "N004",
+      "medianGapMs": 378246,
       "sessions": 7,
       "to": "N030"
     },
     {
       "count": 11,
-      "from": "N006",
-      "medianGapMs": 41032,
-      "sessions": 9,
-      "to": "N041"
+      "from": "N005",
+      "medianGapMs": 101,
+      "sessions": 11,
+      "to": "N003"
     },
     {
       "count": 11,
@@ -2300,6 +2423,13 @@
       "medianGapMs": 43942,
       "sessions": 9,
       "to": "N038"
+    },
+    {
+      "count": 11,
+      "from": "N012",
+      "medianGapMs": 0,
+      "sessions": 11,
+      "to": "N011"
     },
     {
       "count": 11,
@@ -2331,13 +2461,6 @@
     },
     {
       "count": 11,
-      "from": "N015",
-      "medianGapMs": 45686,
-      "sessions": 9,
-      "to": "N011"
-    },
-    {
-      "count": 11,
       "from": "N018",
       "medianGapMs": 19575,
       "sessions": 10,
@@ -2346,9 +2469,9 @@
     {
       "count": 11,
       "from": "N018",
-      "medianGapMs": 7735,
-      "sessions": 4,
-      "to": "N041"
+      "medianGapMs": 7000,
+      "sessions": 10,
+      "to": "N003"
     },
     {
       "count": 11,
@@ -2356,13 +2479,6 @@
       "medianGapMs": 0,
       "sessions": 10,
       "to": "N002"
-    },
-    {
-      "count": 11,
-      "from": "N031",
-      "medianGapMs": 85228,
-      "sessions": 8,
-      "to": "N001"
     },
     {
       "count": 11,
@@ -2377,20 +2493,6 @@
       "medianGapMs": 221554,
       "sessions": 7,
       "to": "N036"
-    },
-    {
-      "count": 11,
-      "from": "N041",
-      "medianGapMs": 12566,
-      "sessions": 7,
-      "to": "N003"
-    },
-    {
-      "count": 11,
-      "from": "N042",
-      "medianGapMs": 0,
-      "sessions": 9,
-      "to": "N011"
     },
     {
       "count": 10,
@@ -2487,22 +2589,8 @@
       "count": 10,
       "from": "N012",
       "medianGapMs": 0,
-      "sessions": 10,
-      "to": "N011"
-    },
-    {
-      "count": 10,
-      "from": "N012",
-      "medianGapMs": 0,
       "sessions": 9,
       "to": "N015"
-    },
-    {
-      "count": 10,
-      "from": "N018",
-      "medianGapMs": 18285,
-      "sessions": 9,
-      "to": "N003"
     },
     {
       "count": 10,
@@ -2513,10 +2601,31 @@
     },
     {
       "count": 10,
+      "from": "N031",
+      "medianGapMs": 14393,
+      "sessions": 10,
+      "to": "N002"
+    },
+    {
+      "count": 10,
       "from": "N035",
       "medianGapMs": 5487,
       "sessions": 10,
       "to": "N004"
+    },
+    {
+      "count": 10,
+      "from": "N041",
+      "medianGapMs": 23953,
+      "sessions": 7,
+      "to": "N006"
+    },
+    {
+      "count": 10,
+      "from": "N042",
+      "medianGapMs": 0,
+      "sessions": 6,
+      "to": "N030"
     },
     {
       "count": 9,
@@ -2534,24 +2643,17 @@
     },
     {
       "count": 9,
-      "from": "N003",
-      "medianGapMs": 12102,
-      "sessions": 6,
-      "to": "N041"
-    },
-    {
-      "count": 9,
-      "from": "N004",
-      "medianGapMs": 8155,
-      "sessions": 9,
-      "to": "N035"
-    },
-    {
-      "count": 9,
       "from": "N010",
       "medianGapMs": 0,
       "sessions": 9,
       "to": "N001"
+    },
+    {
+      "count": 9,
+      "from": "N013",
+      "medianGapMs": 27452,
+      "sessions": 8,
+      "to": "N004"
     },
     {
       "count": 9,
@@ -2563,16 +2665,16 @@
     {
       "count": 9,
       "from": "N031",
-      "medianGapMs": 11898,
-      "sessions": 9,
-      "to": "N002"
+      "medianGapMs": 705,
+      "sessions": 8,
+      "to": "N035"
     },
     {
       "count": 9,
       "from": "N031",
-      "medianGapMs": 705,
-      "sessions": 8,
-      "to": "N035"
+      "medianGapMs": 5840,
+      "sessions": 6,
+      "to": "N006"
     },
     {
       "count": 9,
@@ -2601,20 +2703,6 @@
       "medianGapMs": 367089,
       "sessions": 9,
       "to": "N005"
-    },
-    {
-      "count": 9,
-      "from": "N041",
-      "medianGapMs": 29082,
-      "sessions": 6,
-      "to": "N006"
-    },
-    {
-      "count": 9,
-      "from": "N041",
-      "medianGapMs": 7711,
-      "sessions": 3,
-      "to": "N020"
     },
     {
       "count": 8,
@@ -2653,17 +2741,17 @@
     },
     {
       "count": 8,
+      "from": "N006",
+      "medianGapMs": 10099,
+      "sessions": 8,
+      "to": "N035"
+    },
+    {
+      "count": 8,
       "from": "N011",
       "medianGapMs": 70180,
       "sessions": 6,
       "to": "N021"
-    },
-    {
-      "count": 8,
-      "from": "N013",
-      "medianGapMs": 28010,
-      "sessions": 7,
-      "to": "N004"
     },
     {
       "count": 8,
@@ -2702,6 +2790,13 @@
     },
     {
       "count": 8,
+      "from": "N041",
+      "medianGapMs": 6453,
+      "sessions": 7,
+      "to": "N038"
+    },
+    {
+      "count": 8,
       "from": "N052",
       "medianGapMs": 0,
       "sessions": 7,
@@ -2713,13 +2808,6 @@
       "medianGapMs": 66200,
       "sessions": 7,
       "to": "N021"
-    },
-    {
-      "count": 7,
-      "from": "N006",
-      "medianGapMs": 12873,
-      "sessions": 7,
-      "to": "N035"
     },
     {
       "count": 7,
@@ -2737,6 +2825,13 @@
     },
     {
       "count": 7,
+      "from": "N020",
+      "medianGapMs": 4910,
+      "sessions": 6,
+      "to": "N035"
+    },
+    {
+      "count": 7,
       "from": "N031",
       "medianGapMs": 17858,
       "sessions": 7,
@@ -2748,6 +2843,13 @@
       "medianGapMs": 13419,
       "sessions": 4,
       "to": "N038"
+    },
+    {
+      "count": 7,
+      "from": "N035",
+      "medianGapMs": 4377,
+      "sessions": 5,
+      "to": "N041"
     },
     {
       "count": 7,
@@ -2849,6 +2951,13 @@
     },
     {
       "count": 6,
+      "from": "N006",
+      "medianGapMs": 10593,
+      "sessions": 4,
+      "to": "N031"
+    },
+    {
+      "count": 6,
       "from": "N007",
       "medianGapMs": 18610,
       "sessions": 6,
@@ -2898,17 +3007,17 @@
     },
     {
       "count": 6,
-      "from": "N020",
-      "medianGapMs": 13178,
-      "sessions": 5,
-      "to": "N004"
+      "from": "N018",
+      "medianGapMs": 468294,
+      "sessions": 4,
+      "to": "N030"
     },
     {
       "count": 6,
       "from": "N020",
-      "medianGapMs": 3488,
+      "medianGapMs": 13178,
       "sessions": 5,
-      "to": "N035"
+      "to": "N004"
     },
     {
       "count": 6,
@@ -2954,13 +3063,6 @@
     },
     {
       "count": 6,
-      "from": "N031",
-      "medianGapMs": 10508,
-      "sessions": 5,
-      "to": "N006"
-    },
-    {
-      "count": 6,
       "from": "N032",
       "medianGapMs": 0,
       "sessions": 4,
@@ -2990,7 +3092,7 @@
     {
       "count": 6,
       "from": "N038",
-      "medianGapMs": 377407,
+      "medianGapMs": 372387,
       "sessions": 6,
       "to": "N011"
     },
@@ -3000,13 +3102,6 @@
       "medianGapMs": 254165,
       "sessions": 6,
       "to": "N012"
-    },
-    {
-      "count": 6,
-      "from": "N041",
-      "medianGapMs": 14004,
-      "sessions": 5,
-      "to": "N038"
     },
     {
       "count": 6,
@@ -3028,6 +3123,13 @@
       "medianGapMs": 0,
       "sessions": 6,
       "to": "N041"
+    },
+    {
+      "count": 6,
+      "from": "N060",
+      "medianGapMs": 358,
+      "sessions": 6,
+      "to": "N018"
     },
     {
       "count": 5,
@@ -3056,13 +3158,6 @@
       "medianGapMs": 114720,
       "sessions": 5,
       "to": "N021"
-    },
-    {
-      "count": 5,
-      "from": "N004",
-      "medianGapMs": 378246,
-      "sessions": 5,
-      "to": "N030"
     },
     {
       "count": 5,
@@ -3123,7 +3218,7 @@
     {
       "count": 5,
       "from": "N009",
-      "medianGapMs": 13439,
+      "medianGapMs": 0,
       "sessions": 4,
       "to": "N011"
     },
@@ -3133,6 +3228,13 @@
       "medianGapMs": 0,
       "sessions": 5,
       "to": "N005"
+    },
+    {
+      "count": 5,
+      "from": "N011",
+      "medianGapMs": 145217,
+      "sessions": 3,
+      "to": "N024"
     },
     {
       "count": 5,
@@ -3200,9 +3302,16 @@
     {
       "count": 5,
       "from": "N018",
-      "medianGapMs": 418773,
-      "sessions": 3,
-      "to": "N030"
+      "medianGapMs": 981,
+      "sessions": 4,
+      "to": "N015"
+    },
+    {
+      "count": 5,
+      "from": "N018",
+      "medianGapMs": 16413,
+      "sessions": 4,
+      "to": "N013"
     },
     {
       "count": 5,
@@ -3360,6 +3469,13 @@
     },
     {
       "count": 4,
+      "from": "N007",
+      "medianGapMs": 156940,
+      "sessions": 4,
+      "to": "N001"
+    },
+    {
+      "count": 4,
       "from": "N008",
       "medianGapMs": 6261,
       "sessions": 4,
@@ -3378,13 +3494,6 @@
       "medianGapMs": 0,
       "sessions": 4,
       "to": "N030"
-    },
-    {
-      "count": 4,
-      "from": "N011",
-      "medianGapMs": 174501,
-      "sessions": 2,
-      "to": "N024"
     },
     {
       "count": 4,
@@ -3420,20 +3529,6 @@
       "medianGapMs": 355712,
       "sessions": 4,
       "to": "N042"
-    },
-    {
-      "count": 4,
-      "from": "N018",
-      "medianGapMs": 1786,
-      "sessions": 3,
-      "to": "N015"
-    },
-    {
-      "count": 4,
-      "from": "N018",
-      "medianGapMs": 16477,
-      "sessions": 3,
-      "to": "N013"
     },
     {
       "count": 4,
@@ -3577,6 +3672,20 @@
     },
     {
       "count": 4,
+      "from": "N041",
+      "medianGapMs": 6343,
+      "sessions": 4,
+      "to": "N021"
+    },
+    {
+      "count": 4,
+      "from": "N041",
+      "medianGapMs": 6705,
+      "sessions": 3,
+      "to": "N004"
+    },
+    {
+      "count": 4,
       "from": "N042",
       "medianGapMs": 0,
       "sessions": 4,
@@ -3595,13 +3704,6 @@
       "medianGapMs": 0,
       "sessions": 4,
       "to": "N021"
-    },
-    {
-      "count": 4,
-      "from": "N042",
-      "medianGapMs": 0,
-      "sessions": 2,
-      "to": "N030"
     },
     {
       "count": 4,
@@ -3637,6 +3739,13 @@
       "medianGapMs": 9596,
       "sessions": 4,
       "to": "N038"
+    },
+    {
+      "count": 4,
+      "from": "N060",
+      "medianGapMs": 6290,
+      "sessions": 4,
+      "to": "N002"
     },
     {
       "count": 4,
@@ -3704,13 +3813,6 @@
     {
       "count": 3,
       "from": "N006",
-      "medianGapMs": 1811898,
-      "sessions": 3,
-      "to": "N031"
-    },
-    {
-      "count": 3,
-      "from": "N006",
       "medianGapMs": 580816,
       "sessions": 3,
       "to": "N042"
@@ -3735,13 +3837,6 @@
       "medianGapMs": 27802,
       "sessions": 3,
       "to": "N047"
-    },
-    {
-      "count": 3,
-      "from": "N007",
-      "medianGapMs": 180406,
-      "sessions": 3,
-      "to": "N001"
     },
     {
       "count": 3,
@@ -3823,6 +3918,13 @@
     {
       "count": 3,
       "from": "N018",
+      "medianGapMs": 422,
+      "sessions": 3,
+      "to": "N031"
+    },
+    {
+      "count": 3,
+      "from": "N018",
       "medianGapMs": 484017,
       "sessions": 3,
       "to": "N011"
@@ -3850,6 +3952,13 @@
     },
     {
       "count": 3,
+      "from": "N020",
+      "medianGapMs": 12114,
+      "sessions": 3,
+      "to": "N031"
+    },
+    {
+      "count": 3,
       "from": "N021",
       "medianGapMs": 0,
       "sessions": 3,
@@ -3861,6 +3970,13 @@
       "medianGapMs": 17669,
       "sessions": 3,
       "to": "N005"
+    },
+    {
+      "count": 3,
+      "from": "N021",
+      "medianGapMs": 0,
+      "sessions": 3,
+      "to": "N030"
     },
     {
       "count": 3,
@@ -3977,9 +4093,9 @@
     {
       "count": 3,
       "from": "N041",
-      "medianGapMs": 11928,
-      "sessions": 3,
-      "to": "N021"
+      "medianGapMs": 2060,
+      "sessions": 2,
+      "to": "N035"
     },
     {
       "count": 3,
@@ -4047,23 +4163,9 @@
     {
       "count": 3,
       "from": "N060",
-      "medianGapMs": 373,
-      "sessions": 3,
-      "to": "N018"
-    },
-    {
-      "count": 3,
-      "from": "N060",
       "medianGapMs": 3290139,
       "sessions": 3,
       "to": "N001"
-    },
-    {
-      "count": 3,
-      "from": "N060",
-      "medianGapMs": 12276,
-      "sessions": 3,
-      "to": "N002"
     },
     {
       "count": 2,
@@ -4148,6 +4250,13 @@
       "medianGapMs": 538032,
       "sessions": 2,
       "to": "N034"
+    },
+    {
+      "count": 2,
+      "from": "N006",
+      "medianGapMs": 108473,
+      "sessions": 2,
+      "to": "N009"
     },
     {
       "count": 2,
@@ -4271,13 +4380,6 @@
     {
       "count": 2,
       "from": "N018",
-      "medianGapMs": 229,
-      "sessions": 2,
-      "to": "N031"
-    },
-    {
-      "count": 2,
-      "from": "N018",
       "medianGapMs": 2101229,
       "sessions": 2,
       "to": "N005"
@@ -4295,13 +4397,6 @@
       "medianGapMs": 283629,
       "sessions": 2,
       "to": "N001"
-    },
-    {
-      "count": 2,
-      "from": "N020",
-      "medianGapMs": 336175,
-      "sessions": 2,
-      "to": "N031"
     },
     {
       "count": 2,
@@ -4334,13 +4429,6 @@
     {
       "count": 2,
       "from": "N021",
-      "medianGapMs": 0,
-      "sessions": 2,
-      "to": "N030"
-    },
-    {
-      "count": 2,
-      "from": "N021",
       "medianGapMs": 25425,
       "sessions": 2,
       "to": "N055"
@@ -4358,6 +4446,13 @@
       "medianGapMs": 144964,
       "sessions": 2,
       "to": "N007"
+    },
+    {
+      "count": 2,
+      "from": "N024",
+      "medianGapMs": 444355,
+      "sessions": 2,
+      "to": "N020"
     },
     {
       "count": 2,
@@ -4393,6 +4488,13 @@
       "medianGapMs": 58810,
       "sessions": 2,
       "to": "N038"
+    },
+    {
+      "count": 2,
+      "from": "N030",
+      "medianGapMs": 0,
+      "sessions": 2,
+      "to": "N004"
     },
     {
       "count": 2,
@@ -4533,6 +4635,13 @@
       "medianGapMs": 31336,
       "sessions": 2,
       "to": "N047"
+    },
+    {
+      "count": 2,
+      "from": "N041",
+      "medianGapMs": 5523,
+      "sessions": 2,
+      "to": "N013"
     },
     {
       "count": 2,
@@ -4736,6 +4845,13 @@
       "medianGapMs": 15632,
       "sessions": 1,
       "to": "N018"
+    },
+    {
+      "count": 1,
+      "from": "N005",
+      "medianGapMs": 272,
+      "sessions": 1,
+      "to": "N009"
     },
     {
       "count": 1,
@@ -5272,13 +5388,6 @@
     {
       "count": 1,
       "from": "N024",
-      "medianGapMs": 655753,
-      "sessions": 1,
-      "to": "N020"
-    },
-    {
-      "count": 1,
-      "from": "N024",
       "medianGapMs": 11478,
       "sessions": 1,
       "to": "N015"
@@ -5352,13 +5461,6 @@
       "medianGapMs": 0,
       "sessions": 1,
       "to": "N042"
-    },
-    {
-      "count": 1,
-      "from": "N030",
-      "medianGapMs": 0,
-      "sessions": 1,
-      "to": "N004"
     },
     {
       "count": 1,
@@ -5436,6 +5538,13 @@
       "medianGapMs": 2231691,
       "sessions": 1,
       "to": "N018"
+    },
+    {
+      "count": 1,
+      "from": "N034",
+      "medianGapMs": 47531,
+      "sessions": 1,
+      "to": "N040"
     },
     {
       "count": 1,
@@ -5608,9 +5717,9 @@
     {
       "count": 1,
       "from": "N041",
-      "medianGapMs": 9427,
+      "medianGapMs": 806,
       "sessions": 1,
-      "to": "N013"
+      "to": "N008"
     },
     {
       "count": 1,
@@ -5793,6 +5902,13 @@
       "medianGapMs": 3752,
       "sessions": 1,
       "to": "N015"
+    },
+    {
+      "count": 1,
+      "from": "N065",
+      "medianGapMs": 0,
+      "sessions": 1,
+      "to": "N024"
     }
   ],
   "motifIndex": {
@@ -6069,6 +6185,13 @@
         "Bash(python3:stdin)"
       ]
     },
+    "M0CAEC": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Mcp(linear)"
+      ]
+    },
     "M0CB0A": {
       "kind": "ritual",
       "sequence": [
@@ -6261,6 +6384,15 @@
         "Bash(git)"
       ]
     },
+    "M14F5D": {
+      "kind": "ritual",
+      "sequence": [
+        "Skill(subagent-driven-development)",
+        "User",
+        "Bash(git)",
+        "Bash(other)"
+      ]
+    },
     "M15019": {
       "kind": "ritual",
       "sequence": [
@@ -6312,6 +6444,14 @@
       "sequence": [
         "User",
         "Tool(other)"
+      ]
+    },
+    "M182AF": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Mcp(linear)",
+        "Mcp(linear)"
       ]
     },
     "M1904A": {
@@ -6429,6 +6569,13 @@
         "Mcp(other)",
         "Mcp(other)",
         "Mcp(other)"
+      ]
+    },
+    "M21B73": {
+      "kind": "ritual",
+      "sequence": [
+        "Bash(other)",
+        "Tool(other)"
       ]
     },
     "M22F5A": {
@@ -6598,6 +6745,15 @@
         "Mcp(slack)"
       ]
     },
+    "M307C4": {
+      "kind": "ritual",
+      "sequence": [
+        "User",
+        "Tool(other)",
+        "Tool(other)",
+        "Tool(other)"
+      ]
+    },
     "M30963": {
       "kind": "ritual",
       "sequence": [
@@ -6663,6 +6819,15 @@
         "User",
         "User",
         "Bash(git)"
+      ]
+    },
+    "M35910": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(slack)",
+        "Mcp(slack)"
       ]
     },
     "M3705B": {
@@ -7041,6 +7206,16 @@
         "Tool(other)"
       ]
     },
+    "M4F6C2": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(linear)",
+        "Mcp(linear)",
+        "Mcp(linear)"
+      ]
+    },
     "M50CF3": {
       "kind": "ritual",
       "sequence": [
@@ -7282,6 +7457,15 @@
         "Mcp(fireflies)"
       ]
     },
+    "M5D424": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(linear)",
+        "Mcp(linear)"
+      ]
+    },
     "M5DEE1": {
       "kind": "ritual",
       "sequence": [
@@ -7445,6 +7629,14 @@
         "User",
         "ToolSearch",
         "ToolSearch"
+      ]
+    },
+    "M66E11": {
+      "kind": "ritual",
+      "sequence": [
+        "Mcp(slack)",
+        "Tool(other)",
+        "Tool(other)"
       ]
     },
     "M67A02": {
@@ -7635,6 +7827,14 @@
         "User"
       ]
     },
+    "M7557F": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(linear)"
+      ]
+    },
     "M75BBA": {
       "kind": "ritual",
       "sequence": [
@@ -7729,6 +7929,15 @@
       "sequence": [
         "Bash(script)",
         "Bash(sed)"
+      ]
+    },
+    "M7AB3A": {
+      "kind": "ritual",
+      "sequence": [
+        "User",
+        "User",
+        "User",
+        "Tool(other)"
       ]
     },
     "M7AC87": {
@@ -7855,6 +8064,17 @@
         "Bash(grep)",
         "Bash(grep)",
         "Bash(other)"
+      ]
+    },
+    "M84D79": {
+      "kind": "ritual",
+      "sequence": [
+        "Read(.md)",
+        "AskUserQuestion",
+        "User",
+        "User",
+        "ToolSearch",
+        "Mcp(slack)"
       ]
     },
     "M87831": {
@@ -7994,6 +8214,14 @@
         "Bash(git)",
         "User",
         "User"
+      ]
+    },
+    "M8FE31": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(other)"
       ]
     },
     "M9120D": {
@@ -8504,6 +8732,13 @@
         "Bash(python3:stdin)"
       ]
     },
+    "MBAC8E": {
+      "kind": "ritual",
+      "sequence": [
+        "Tool(other)",
+        "Mcp(slack)"
+      ]
+    },
     "MBBD8C": {
       "kind": "ritual",
       "sequence": [
@@ -8968,6 +9203,15 @@
         "Bash(other)"
       ]
     },
+    "MDA21A": {
+      "kind": "ritual",
+      "sequence": [
+        "User",
+        "User",
+        "Tool(other)",
+        "Tool(other)"
+      ]
+    },
     "MDA4CC": {
       "kind": "ritual",
       "sequence": [
@@ -9012,6 +9256,13 @@
         "User"
       ]
     },
+    "MDC08A": {
+      "kind": "ritual",
+      "sequence": [
+        "Mcp(slack)",
+        "Tool(other)"
+      ]
+    },
     "MDC7BF": {
       "kind": "ritual",
       "sequence": [
@@ -9036,6 +9287,16 @@
         "User",
         "User",
         "Task(general-purpose)"
+      ]
+    },
+    "MDEE91": {
+      "kind": "ritual",
+      "sequence": [
+        "User",
+        "Tool(other)",
+        "Tool(other)",
+        "Tool(other)",
+        "Tool(other)"
       ]
     },
     "MDFB7D": {
@@ -9220,6 +9481,14 @@
         "User",
         "Skill(other)",
         "User"
+      ]
+    },
+    "MEFEDF": {
+      "kind": "ritual",
+      "sequence": [
+        "Bash(git)",
+        "Tool(other)",
+        "Tool(other)"
       ]
     },
     "MF0661": {
@@ -9415,7 +9684,7 @@
       ]
     }
   },
-  "nextNode": 63,
+  "nextNode": 67,
   "nodes": {
     "N001": {
       "class": "doc",
@@ -9550,6 +9819,11 @@
           "distinctSessions": 323,
           "occurrences": 1395,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 325,
+          "occurrences": 1399,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [
@@ -9590,17 +9864,17 @@
         "ToolSearch"
       ],
       "stats": {
-        "betweenness": 0.212,
-        "buildScore": 59913802,
+        "betweenness": 0.203,
+        "buildScore": 59480746,
         "correctionRate": 0.041,
         "crossProject": true,
         "distinctProjects": 65,
-        "distinctSessions": 323,
-        "frictionMassMs": 49433830,
+        "distinctSessions": 325,
+        "frictionMassMs": 49443679,
         "medianElapsedMs": 7845,
-        "occurrences": 1395,
+        "occurrences": 1399,
         "retryDepth": 1,
-        "weightedDegree": 1252
+        "weightedDegree": 1258
       },
       "status": "new",
       "summary": "A request lands and the first action is fetching deferred tool schemas, 450 times across 35 projects at a 12s median. The fetch is a fixed per-session cost that precedes the real work.",
@@ -9741,6 +10015,11 @@
           "distinctSessions": 213,
           "occurrences": 2128,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 216,
+          "occurrences": 2099,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -9782,16 +10061,16 @@
       ],
       "stats": {
         "betweenness": 1,
-        "buildScore": 389187088,
-        "correctionRate": 0.215,
+        "buildScore": 365081442,
+        "correctionRate": 0.211,
         "crossProject": true,
         "distinctProjects": 65,
-        "distinctSessions": 213,
-        "frictionMassMs": 194593544,
+        "distinctSessions": 216,
+        "frictionMassMs": 182540721,
         "medianElapsedMs": 25071,
-        "occurrences": 2128,
+        "occurrences": 2099,
         "retryDepth": 11,
-        "weightedDegree": 3278
+        "weightedDegree": 3346
       },
       "status": "new",
       "summary": "A request is answered with an unrecognized or custom command, 900 times across 43 projects, with a 19% correction rate and re-run streaks up to 9 deep. This node has the highest betweenness in the flow graph: most workflows pass through it.",
@@ -9932,6 +10211,11 @@
           "distinctSessions": 249,
           "occurrences": 3404,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 253,
+          "occurrences": 3416,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -9974,17 +10258,17 @@
         "Bash(git)"
       ],
       "stats": {
-        "betweenness": 0.795,
-        "buildScore": 699299981,
-        "correctionRate": 0.196,
+        "betweenness": 0.725,
+        "buildScore": 634658414,
+        "correctionRate": 0.194,
         "crossProject": true,
-        "distinctProjects": 68,
-        "distinctSessions": 249,
-        "frictionMassMs": 389582162,
+        "distinctProjects": 69,
+        "distinctSessions": 253,
+        "frictionMassMs": 367917921,
         "medianElapsedMs": 17526,
-        "occurrences": 3404,
+        "occurrences": 3416,
         "retryDepth": 20,
-        "weightedDegree": 3739
+        "weightedDegree": 3819
       },
       "status": "new",
       "summary": "A request starts with git calls for orientation or ends with a walked commit sequence, 635 times across 38 projects, with streaks up to 10 git calls and a 17% correction rate. Git state is read one command at a time and then disputed.",
@@ -10125,6 +10409,11 @@
           "distinctSessions": 222,
           "occurrences": 3265,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 229,
+          "occurrences": 3535,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -10181,17 +10470,17 @@
         "Mcp(linear)"
       ],
       "stats": {
-        "betweenness": 0.297,
-        "buildScore": 351582131,
-        "correctionRate": 0.121,
+        "betweenness": 0.332,
+        "buildScore": 371879855,
+        "correctionRate": 0.115,
         "crossProject": true,
-        "distinctProjects": 55,
-        "distinctSessions": 222,
-        "frictionMassMs": 271073347,
-        "medianElapsedMs": 4102,
-        "occurrences": 3265,
+        "distinctProjects": 58,
+        "distinctSessions": 229,
+        "frictionMassMs": 279189080,
+        "medianElapsedMs": 2565,
+        "occurrences": 3535,
         "retryDepth": 66,
-        "weightedDegree": 1674
+        "weightedDegree": 1794
       },
       "status": "new",
       "summary": "Consecutive Linear MCP calls drive ticket creation and edits one API call at a time, 1266 times across 30 projects, with streaks up to 15 calls and a 12% correction rate. Ticket content is then reworked by hand.",
@@ -10332,6 +10621,11 @@
           "distinctSessions": 144,
           "occurrences": 531,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 144,
+          "occurrences": 511,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -10349,17 +10643,17 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.133,
-        "buildScore": 7173029,
+        "betweenness": 0.127,
+        "buildScore": 5397907,
         "correctionRate": 0.047,
         "crossProject": true,
         "distinctProjects": 53,
         "distinctSessions": 144,
-        "frictionMassMs": 6331005,
+        "frictionMassMs": 4789625,
         "medianElapsedMs": 4255,
-        "occurrences": 531,
+        "occurrences": 511,
         "retryDepth": 1,
-        "weightedDegree": 350
+        "weightedDegree": 349
       },
       "status": "rejected",
       "summary": "A non-generic skill is invoked and a user-role record follows at once, 186 times across 32 projects at an 8s median with a 5% correction rate. Most of these are the skill body arriving as a user message, not a correction.",
@@ -10500,6 +10794,11 @@
           "distinctSessions": 147,
           "occurrences": 1397,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 148,
+          "occurrences": 1402,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [
@@ -10546,17 +10845,17 @@
         "Bash(python3:stdin)"
       ],
       "stats": {
-        "betweenness": 0.306,
-        "buildScore": 54179112,
+        "betweenness": 0.291,
+        "buildScore": 53940874,
         "correctionRate": 0.09,
         "crossProject": true,
         "distinctProjects": 57,
-        "distinctSessions": 147,
-        "frictionMassMs": 41484772,
+        "distinctSessions": 148,
+        "frictionMassMs": 41782242,
         "medianElapsedMs": 12922,
-        "occurrences": 1397,
+        "occurrences": 1402,
         "retryDepth": 12,
-        "weightedDegree": 1601
+        "weightedDegree": 1626
       },
       "status": "new",
       "summary": "Hand-written Python fed through stdin for data inspection and munging, 780 times across 36 projects with re-run streaks up to 12 deep. Each request routinely costs several one-off scripts.",
@@ -10697,6 +10996,11 @@
           "distinctSessions": 151,
           "occurrences": 1099,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 154,
+          "occurrences": 1113,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -10722,17 +11026,17 @@
         "Bash(sed)"
       ],
       "stats": {
-        "betweenness": 0.627,
-        "buildScore": 11477276,
-        "correctionRate": 0.086,
+        "betweenness": 0.602,
+        "buildScore": 11332465,
+        "correctionRate": 0.085,
         "crossProject": true,
-        "distinctProjects": 60,
-        "distinctSessions": 151,
-        "frictionMassMs": 7054257,
+        "distinctProjects": 61,
+        "distinctSessions": 154,
+        "frictionMassMs": 7073948,
         "medianElapsedMs": 4487,
-        "occurrences": 1099,
+        "occurrences": 1113,
         "retryDepth": 11,
-        "weightedDegree": 3227
+        "weightedDegree": 3249
       },
       "status": "new",
       "summary": "grep to locate, sed to rewrite in place, grep again to verify, 413 times across 31 projects with streaks up to 11 edits. The verification is manual and sed fails silently on a miss.",
@@ -10873,6 +11177,11 @@
           "distinctSessions": 57,
           "occurrences": 64,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 57,
+          "occurrences": 64,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -11038,11 +11347,17 @@
           "distinctSessions": 171,
           "occurrences": 896,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 175,
+          "occurrences": 893,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
       "motifs": [
         "M0A3F3",
+        "M14F5D",
         "M43D3F",
         "M48FD5",
         "M560AA",
@@ -11068,16 +11383,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 24219678,
-        "correctionRate": 0.148,
+        "buildScore": 23343306,
+        "correctionRate": 0.144,
         "crossProject": true,
-        "distinctProjects": 53,
-        "distinctSessions": 171,
-        "frictionMassMs": 24219678,
-        "medianElapsedMs": 15324,
-        "occurrences": 896,
+        "distinctProjects": 58,
+        "distinctSessions": 175,
+        "frictionMassMs": 23343306,
+        "medianElapsedMs": 9518,
+        "occurrences": 893,
         "retryDepth": 1,
-        "weightedDegree": 1536
+        "weightedDegree": 1569
       },
       "status": "new",
       "summary": "A git call followed by an unrecognized or custom command, 200 times across 30 projects with a 20% correction rate. Pull or checkout, then run something that cannot yet be named.",
@@ -11218,6 +11533,11 @@
           "distinctSessions": 133,
           "occurrences": 587,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 134,
+          "occurrences": 588,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -11245,14 +11565,14 @@
       ],
       "stats": {
         "betweenness": 0.001,
-        "buildScore": 79030065,
+        "buildScore": 79021494,
         "correctionRate": 0.262,
         "crossProject": true,
         "distinctProjects": 50,
-        "distinctSessions": 133,
-        "frictionMassMs": 78951114,
+        "distinctSessions": 134,
+        "frictionMassMs": 78942551,
         "medianElapsedMs": 103228,
-        "occurrences": 587,
+        "occurrences": 588,
         "retryDepth": 1,
         "weightedDegree": 752
       },
@@ -11395,12 +11715,18 @@
           "distinctSessions": 134,
           "occurrences": 1729,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 147,
+          "occurrences": 1926,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
       "motifs": [
         "M0C195",
         "M1904A",
+        "M307C4",
         "M30963",
         "M47752",
         "M4EF8B",
@@ -11412,6 +11738,7 @@
         "M6ED2F",
         "M7083F",
         "M754AA",
+        "M7AB3A",
         "M7C233",
         "M8F0C4",
         "M93784",
@@ -11422,8 +11749,10 @@
         "MC6669",
         "MCB2C7",
         "MCD3C5",
+        "MDA21A",
         "MDDF1F",
         "MDE474",
+        "MDEE91",
         "ME2B1E",
         "MFB97A",
         "MFD346"
@@ -11434,17 +11763,17 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.208,
-        "buildScore": 300939382,
-        "correctionRate": 0.36,
+        "betweenness": 0.255,
+        "buildScore": 319280662,
+        "correctionRate": 0.324,
         "crossProject": true,
-        "distinctProjects": 43,
-        "distinctSessions": 134,
-        "frictionMassMs": 249122005,
-        "medianElapsedMs": 166882,
-        "occurrences": 1729,
+        "distinctProjects": 48,
+        "distinctSessions": 147,
+        "frictionMassMs": 254406902,
+        "medianElapsedMs": 154949,
+        "occurrences": 1926,
         "retryDepth": 13,
-        "weightedDegree": 1153
+        "weightedDegree": 1303
       },
       "status": "new",
       "summary": "A general-purpose subagent returns and the human corrects about 3 minutes later, 376 times across 13 projects with a 31% correction rate. Delegated work does not land on first output.",
@@ -11585,6 +11914,11 @@
           "distinctSessions": 153,
           "occurrences": 638,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 154,
+          "occurrences": 613,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -11604,17 +11938,17 @@
         "Bash(grep)"
       ],
       "stats": {
-        "betweenness": 0.006,
-        "buildScore": 62413522,
-        "correctionRate": 0.226,
+        "betweenness": 0.005,
+        "buildScore": 57860824,
+        "correctionRate": 0.225,
         "crossProject": true,
         "distinctProjects": 56,
-        "distinctSessions": 153,
-        "frictionMassMs": 62041274,
+        "distinctSessions": 154,
+        "frictionMassMs": 57572959,
         "medianElapsedMs": 101706,
-        "occurrences": 638,
+        "occurrences": 613,
         "retryDepth": 1,
-        "weightedDegree": 693
+        "weightedDegree": 695
       },
       "status": "new",
       "summary": "A request is answered with an immediate grep, 99 times across 27 projects. Same orientation gap as the find and git variants.",
@@ -11755,6 +12089,11 @@
           "distinctSessions": 22,
           "occurrences": 233,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 22,
+          "occurrences": 233,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -11780,7 +12119,7 @@
         "medianElapsedMs": 2920,
         "occurrences": 233,
         "retryDepth": 21,
-        "weightedDegree": 165
+        "weightedDegree": 172
       },
       "status": "new",
       "summary": "Consecutive Box MCP calls fetch or list documents one file at a time, 215 times across 12 projects with streaks up to 21 calls. Bulk document work driven per file.",
@@ -11921,6 +12260,11 @@
           "distinctSessions": 82,
           "occurrences": 162,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 82,
+          "occurrences": 162,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12091,6 +12435,11 @@
           "distinctSessions": 137,
           "occurrences": 1210,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 140,
+          "occurrences": 1232,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12118,17 +12467,17 @@
         "Bash(gh)"
       ],
       "stats": {
-        "betweenness": 0.281,
-        "buildScore": 134208588,
-        "correctionRate": 0.2,
+        "betweenness": 0.279,
+        "buildScore": 134966026,
+        "correctionRate": 0.197,
         "crossProject": true,
-        "distinctProjects": 43,
-        "distinctSessions": 137,
-        "frictionMassMs": 104768609,
+        "distinctProjects": 44,
+        "distinctSessions": 140,
+        "frictionMassMs": 105524649,
         "medianElapsedMs": 13174,
-        "occurrences": 1210,
+        "occurrences": 1232,
         "retryDepth": 16,
-        "weightedDegree": 1298
+        "weightedDegree": 1341
       },
       "status": "new",
       "summary": "A request is answered with gh calls for PR and issue context, 249 times across 18 projects with streaks up to 14 calls. PR state is assembled one query at a time.",
@@ -12269,6 +12618,11 @@
           "distinctSessions": 99,
           "occurrences": 214,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 100,
+          "occurrences": 188,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12287,16 +12641,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 2365788,
-        "correctionRate": 0.108,
+        "buildScore": 1624677,
+        "correctionRate": 0.112,
         "crossProject": true,
-        "distinctProjects": 44,
-        "distinctSessions": 99,
-        "frictionMassMs": 2365788,
-        "medianElapsedMs": 9269,
-        "occurrences": 214,
+        "distinctProjects": 45,
+        "distinctSessions": 100,
+        "frictionMassMs": 1624677,
+        "medianElapsedMs": 8028,
+        "occurrences": 188,
         "retryDepth": 1,
-        "weightedDegree": 456
+        "weightedDegree": 460
       },
       "status": "rejected",
       "summary": "An unrecognized command followed by a grep over its output or the files it touched, 59 times across 24 projects. The command's output is not structured enough to use directly.",
@@ -12437,6 +12791,11 @@
           "distinctSessions": 100,
           "occurrences": 305,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 101,
+          "occurrences": 306,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12454,16 +12813,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 2661113,
+        "buildScore": 2671343,
         "correctionRate": 0.101,
         "crossProject": true,
-        "distinctProjects": 43,
-        "distinctSessions": 100,
-        "frictionMassMs": 2661113,
+        "distinctProjects": 44,
+        "distinctSessions": 101,
+        "frictionMassMs": 2671343,
         "medianElapsedMs": 6643,
-        "occurrences": 305,
+        "occurrences": 306,
         "retryDepth": 1,
-        "weightedDegree": 548
+        "weightedDegree": 550
       },
       "status": "rejected",
       "summary": "A git call followed by an in-place rewrite, 71 times across 17 projects with a 6% correction rate. Check state, then edit, done correctly.",
@@ -12604,6 +12963,11 @@
           "distinctSessions": 49,
           "occurrences": 214,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 51,
+          "occurrences": 223,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12618,17 +12982,17 @@
         "Mcp(fireflies)"
       ],
       "stats": {
-        "betweenness": 0.001,
-        "buildScore": 643118,
-        "correctionRate": 0.033,
+        "betweenness": 0.032,
+        "buildScore": 687797,
+        "correctionRate": 0.031,
         "crossProject": true,
-        "distinctProjects": 26,
-        "distinctSessions": 49,
-        "frictionMassMs": 642476,
-        "medianElapsedMs": 3217,
-        "occurrences": 214,
+        "distinctProjects": 27,
+        "distinctSessions": 51,
+        "frictionMassMs": 666470,
+        "medianElapsedMs": 3190,
+        "occurrences": 223,
         "retryDepth": 9,
-        "weightedDegree": 304
+        "weightedDegree": 348
       },
       "status": "new",
       "summary": "Consecutive Fireflies MCP calls pull meeting data one call at a time, 167 times across 14 projects with streaks up to 8. Same per-item shape as the Box and Linear loops.",
@@ -12769,6 +13133,11 @@
           "distinctSessions": 115,
           "occurrences": 388,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 121,
+          "occurrences": 375,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -12789,16 +13158,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 23223758,
-        "correctionRate": 0.186,
+        "buildScore": 21987026,
+        "correctionRate": 0.192,
         "crossProject": true,
-        "distinctProjects": 40,
-        "distinctSessions": 115,
-        "frictionMassMs": 23223758,
-        "medianElapsedMs": 9282,
-        "occurrences": 388,
+        "distinctProjects": 42,
+        "distinctSessions": 121,
+        "frictionMassMs": 21987026,
+        "medianElapsedMs": 9103,
+        "occurrences": 375,
         "retryDepth": 1,
-        "weightedDegree": 670
+        "weightedDegree": 694
       },
       "status": "new",
       "summary": "A git call followed by a gh call, 70 times across 16 projects with a 20% correction rate. Push, then open or inspect the PR, and the result gets disputed.",
@@ -12939,6 +13308,11 @@
           "distinctSessions": 125,
           "occurrences": 424,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 127,
+          "occurrences": 443,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [
@@ -12961,17 +13335,17 @@
         "Bash(script)"
       ],
       "stats": {
-        "betweenness": 0.174,
-        "buildScore": 42230239,
-        "correctionRate": 0.149,
+        "betweenness": 0.17,
+        "buildScore": 42707940,
+        "correctionRate": 0.144,
         "crossProject": true,
         "distinctProjects": 41,
-        "distinctSessions": 125,
-        "frictionMassMs": 35971243,
-        "medianElapsedMs": 12922,
-        "occurrences": 424,
+        "distinctSessions": 127,
+        "frictionMassMs": 36502513,
+        "medianElapsedMs": 12500,
+        "occurrences": 443,
         "retryDepth": 6,
-        "weightedDegree": 771
+        "weightedDegree": 798
       },
       "status": "new",
       "summary": "An unrecognized command followed by a repo script, 128 times across 17 projects with streaks up to 5 and a 3% correction rate. Build or generate, then run the repo's own check.",
@@ -13112,6 +13486,11 @@
           "distinctSessions": 76,
           "occurrences": 125,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 77,
+          "occurrences": 126,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13126,15 +13505,15 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.016,
-        "buildScore": 13082346,
-        "correctionRate": 0.272,
+        "betweenness": 0.015,
+        "buildScore": 13402470,
+        "correctionRate": 0.27,
         "crossProject": true,
-        "distinctProjects": 32,
-        "distinctSessions": 76,
-        "frictionMassMs": 12876325,
-        "medianElapsedMs": 162551,
-        "occurrences": 125,
+        "distinctProjects": 33,
+        "distinctSessions": 77,
+        "frictionMassMs": 13204404,
+        "medianElapsedMs": 164850,
+        "occurrences": 126,
         "retryDepth": 1,
         "weightedDegree": 132
       },
@@ -13277,6 +13656,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13443,6 +13827,11 @@
           "distinctSessions": 82,
           "occurrences": 170,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 84,
+          "occurrences": 173,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13460,16 +13849,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 1584943,
-        "correctionRate": 0.206,
+        "buildScore": 1597478,
+        "correctionRate": 0.202,
         "crossProject": true,
         "distinctProjects": 33,
-        "distinctSessions": 82,
-        "frictionMassMs": 1584943,
-        "medianElapsedMs": 8993,
-        "occurrences": 170,
+        "distinctSessions": 84,
+        "frictionMassMs": 1597478,
+        "medianElapsedMs": 8836,
+        "occurrences": 173,
         "retryDepth": 1,
-        "weightedDegree": 442
+        "weightedDegree": 448
       },
       "status": "rejected",
       "summary": "A gh call followed by an unrecognized command, 53 times across 14 projects with a 19% correction rate. Fetch PR context, then act on it with a custom tool.",
@@ -13610,6 +13999,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13623,7 +14017,7 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.144,
+        "betweenness": 0.138,
         "buildScore": 0,
         "correctionRate": 0,
         "crossProject": false,
@@ -13633,7 +14027,7 @@
         "medianElapsedMs": 0,
         "occurrences": 0,
         "retryDepth": 0,
-        "weightedDegree": 16
+        "weightedDegree": 21
       },
       "status": "new",
       "summary": "The agent asks a structured question and the answer arrives about 3 minutes later, 37 times across 22 projects. The wait is human time, and 24% of the time a further correction follows.",
@@ -13774,6 +14168,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13937,6 +14336,11 @@
           "distinctSessions": 96,
           "occurrences": 284,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 97,
+          "occurrences": 285,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -13954,16 +14358,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 2303863,
+        "buildScore": 2304680,
         "correctionRate": 0.112,
         "crossProject": true,
-        "distinctProjects": 38,
-        "distinctSessions": 96,
-        "frictionMassMs": 2303863,
+        "distinctProjects": 39,
+        "distinctSessions": 97,
+        "frictionMassMs": 2304680,
         "medianElapsedMs": 6200,
-        "occurrences": 284,
+        "occurrences": 285,
         "retryDepth": 1,
-        "weightedDegree": 568
+        "weightedDegree": 570
       },
       "status": "rejected",
       "summary": "A grep followed by a git call, 44 times across 13 projects. Locate, then check history or stage.",
@@ -14104,6 +14508,11 @@
           "distinctSessions": 32,
           "occurrences": 119,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 32,
+          "occurrences": 79,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14120,16 +14529,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 4788527,
-        "correctionRate": 0.37,
+        "buildScore": 1585767,
+        "correctionRate": 0.506,
         "crossProject": true,
         "distinctProjects": 20,
         "distinctSessions": 32,
-        "frictionMassMs": 4788527,
+        "frictionMassMs": 1585767,
         "medianElapsedMs": 20073,
-        "occurrences": 119,
+        "occurrences": 79,
         "retryDepth": 1,
-        "weightedDegree": 278
+        "weightedDegree": 280
       },
       "status": "new",
       "summary": "An unrecognized command followed by a general-purpose subagent dispatch, 44 times across 7 projects with a 46% correction rate, the highest in the graph. Something runs, and its output is handed to an agent that then misses.",
@@ -14270,6 +14679,11 @@
           "distinctSessions": 77,
           "occurrences": 588,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 92,
+          "occurrences": 667,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14288,17 +14702,17 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.003,
-        "buildScore": 46202632,
-        "correctionRate": 0.323,
+        "betweenness": 0.005,
+        "buildScore": 50063962,
+        "correctionRate": 0.297,
         "crossProject": true,
-        "distinctProjects": 34,
-        "distinctSessions": 77,
-        "frictionMassMs": 46064439,
-        "medianElapsedMs": 76109,
-        "occurrences": 588,
+        "distinctProjects": 40,
+        "distinctSessions": 92,
+        "frictionMassMs": 49814888,
+        "medianElapsedMs": 69614,
+        "occurrences": 667,
         "retryDepth": 1,
-        "weightedDegree": 781
+        "weightedDegree": 898
       },
       "status": "new",
       "summary": "A tool outside the vocabulary is called and the human corrects about 1.5 minutes later, 24 times across 8 projects with a 25% correction rate.",
@@ -14439,6 +14853,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14460,7 +14879,7 @@
         "medianElapsedMs": 0,
         "occurrences": 0,
         "retryDepth": 0,
-        "weightedDegree": 113
+        "weightedDegree": 126
       },
       "status": "new",
       "summary": "Consecutive Harvest MCP calls log time one entry at a time, 125 times across 3 projects with streaks up to 18 calls. Bulk time tracking done per entry.",
@@ -14601,6 +15020,11 @@
           "distinctSessions": 40,
           "occurrences": 68,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 41,
+          "occurrences": 69,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14614,15 +15038,15 @@
         "User"
       ],
       "stats": {
-        "betweenness": 0.002,
-        "buildScore": 26740314,
-        "correctionRate": 0.221,
+        "betweenness": 0.001,
+        "buildScore": 26928553,
+        "correctionRate": 0.217,
         "crossProject": true,
-        "distinctProjects": 14,
-        "distinctSessions": 40,
-        "frictionMassMs": 26686940,
-        "medianElapsedMs": 392455,
-        "occurrences": 68,
+        "distinctProjects": 15,
+        "distinctSessions": 41,
+        "frictionMassMs": 26901651,
+        "medianElapsedMs": 389879,
+        "occurrences": 69,
         "retryDepth": 1,
         "weightedDegree": 37
       },
@@ -14765,6 +15189,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14927,6 +15356,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -14950,7 +15384,7 @@
         "medianElapsedMs": 0,
         "occurrences": 0,
         "retryDepth": 0,
-        "weightedDegree": 35
+        "weightedDegree": 36
       },
       "status": "rejected",
       "summary": "An unrecognized command followed by a structured question to the user, 26 times across 11 projects. The command's result raised a decision the agent could not make.",
@@ -15091,6 +15525,11 @@
           "distinctSessions": 122,
           "occurrences": 1065,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 129,
+          "occurrences": 1108,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15113,17 +15552,17 @@
         "Mcp(slack)"
       ],
       "stats": {
-        "betweenness": 0.135,
-        "buildScore": 14767950,
-        "correctionRate": 0.091,
+        "betweenness": 0.173,
+        "buildScore": 16101253,
+        "correctionRate": 0.09,
         "crossProject": true,
         "distinctProjects": 35,
-        "distinctSessions": 122,
-        "frictionMassMs": 13011410,
-        "medianElapsedMs": 2538,
-        "occurrences": 1065,
+        "distinctSessions": 129,
+        "frictionMassMs": 13726558,
+        "medianElapsedMs": 1356,
+        "occurrences": 1108,
         "retryDepth": 11,
-        "weightedDegree": 1035
+        "weightedDegree": 1157
       },
       "status": "new",
       "summary": "Deferred Slack tool schemas are fetched and then Slack is called in streaks up to 7, 52 times across 10 projects. Same preload gap as Linear and Fireflies.",
@@ -15264,6 +15703,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15428,6 +15872,11 @@
           "distinctSessions": 43,
           "occurrences": 203,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 35,
+          "occurrences": 146,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15445,14 +15894,14 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 19428452,
-        "correctionRate": 0.355,
+        "buildScore": 7549136,
+        "correctionRate": 0.411,
         "crossProject": true,
-        "distinctProjects": 26,
-        "distinctSessions": 43,
-        "frictionMassMs": 19428452,
+        "distinctProjects": 21,
+        "distinctSessions": 35,
+        "frictionMassMs": 7549136,
         "medianElapsedMs": 31808,
-        "occurrences": 203,
+        "occurrences": 146,
         "retryDepth": 1,
         "weightedDegree": 292
       },
@@ -15595,6 +16044,11 @@
           "distinctSessions": 50,
           "occurrences": 302,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 50,
+          "occurrences": 302,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15618,7 +16072,7 @@
         "medianElapsedMs": 1700,
         "occurrences": 302,
         "retryDepth": 21,
-        "weightedDegree": 230
+        "weightedDegree": 233
       },
       "status": "new",
       "summary": "Consecutive edits to markdown files, 56 times across 4 projects with streaks up to 21 and no corrections. Documents revised one Edit call at a time.",
@@ -15754,6 +16208,11 @@
           "distinctSessions": 141,
           "occurrences": 2920,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 145,
+          "occurrences": 2984,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15786,17 +16245,17 @@
         "Mcp(other)"
       ],
       "stats": {
-        "betweenness": 0.254,
-        "buildScore": 244053997,
-        "correctionRate": 0.119,
+        "betweenness": 0.24,
+        "buildScore": 238890285,
+        "correctionRate": 0.117,
         "crossProject": true,
-        "distinctProjects": 27,
-        "distinctSessions": 141,
-        "frictionMassMs": 194620412,
-        "medianElapsedMs": 4301,
-        "occurrences": 2920,
+        "distinctProjects": 29,
+        "distinctSessions": 145,
+        "frictionMassMs": 192653456,
+        "medianElapsedMs": 4422,
+        "occurrences": 2984,
         "retryDepth": 71,
-        "weightedDegree": 986
+        "weightedDegree": 1047
       },
       "status": "new",
       "summary": null,
@@ -15932,6 +16391,11 @@
           "distinctSessions": 69,
           "occurrences": 569,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 80,
+          "occurrences": 825,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -15945,17 +16409,17 @@
         "Tool(other)"
       ],
       "stats": {
-        "betweenness": 0.212,
-        "buildScore": 1437365,
-        "correctionRate": 0.058,
+        "betweenness": 0.368,
+        "buildScore": 1981235,
+        "correctionRate": 0.04,
         "crossProject": true,
-        "distinctProjects": 32,
-        "distinctSessions": 69,
-        "frictionMassMs": 1185945,
-        "medianElapsedMs": 1623,
-        "occurrences": 569,
+        "distinctProjects": 38,
+        "distinctSessions": 80,
+        "frictionMassMs": 1448271,
+        "medianElapsedMs": 1422,
+        "occurrences": 825,
         "retryDepth": 23,
-        "weightedDegree": 1397
+        "weightedDegree": 2043
       },
       "status": "new",
       "summary": null,
@@ -16091,6 +16555,11 @@
           "distinctSessions": 83,
           "occurrences": 260,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 88,
+          "occurrences": 274,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -16107,16 +16576,16 @@
       ],
       "stats": {
         "betweenness": 0.001,
-        "buildScore": 41720319,
-        "correctionRate": 0.304,
+        "buildScore": 40698461,
+        "correctionRate": 0.303,
         "crossProject": true,
-        "distinctProjects": 28,
-        "distinctSessions": 83,
-        "frictionMassMs": 41678640,
-        "medianElapsedMs": 154742,
-        "occurrences": 260,
+        "distinctProjects": 29,
+        "distinctSessions": 88,
+        "frictionMassMs": 40657803,
+        "medianElapsedMs": 157466,
+        "occurrences": 274,
         "retryDepth": 1,
-        "weightedDegree": 329
+        "weightedDegree": 355
       },
       "status": "new",
       "summary": null,
@@ -16252,6 +16721,11 @@
           "distinctSessions": 47,
           "occurrences": 111,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 47,
+          "occurrences": 111,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -16411,6 +16885,11 @@
           "distinctSessions": 36,
           "occurrences": 66,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 36,
+          "occurrences": 66,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -16570,6 +17049,11 @@
           "distinctSessions": 57,
           "occurrences": 73,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 58,
+          "occurrences": 74,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -16584,16 +17068,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 473697,
-        "correctionRate": 0.178,
+        "buildScore": 479520,
+        "correctionRate": 0.176,
         "crossProject": true,
-        "distinctProjects": 16,
-        "distinctSessions": 57,
-        "frictionMassMs": 473697,
-        "medianElapsedMs": 6489,
-        "occurrences": 73,
+        "distinctProjects": 17,
+        "distinctSessions": 58,
+        "frictionMassMs": 479520,
+        "medianElapsedMs": 6480,
+        "occurrences": 74,
         "retryDepth": 1,
-        "weightedDegree": 146
+        "weightedDegree": 148
       },
       "status": "new",
       "summary": null,
@@ -16729,6 +17213,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -16889,6 +17378,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17047,6 +17541,11 @@
           "distinctSessions": 36,
           "occurrences": 41,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 36,
+          "occurrences": 41,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17205,6 +17704,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17236,7 +17740,7 @@
       "type": null
     },
     "N050": {
-      "class": "doc",
+      "class": "unclassified",
       "created": "2026-10-30",
       "history": [
         {
@@ -17363,6 +17867,11 @@
           "distinctSessions": 26,
           "occurrences": 37,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17376,16 +17885,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 638139,
-        "correctionRate": 0.081,
-        "crossProject": true,
-        "distinctProjects": 17,
-        "distinctSessions": 26,
-        "frictionMassMs": 638139,
-        "medianElapsedMs": 17247,
-        "occurrences": 37,
-        "retryDepth": 1,
-        "weightedDegree": 74
+        "buildScore": 0,
+        "correctionRate": 0,
+        "crossProject": false,
+        "distinctProjects": 0,
+        "distinctSessions": 0,
+        "frictionMassMs": 0,
+        "medianElapsedMs": 0,
+        "occurrences": 0,
+        "retryDepth": 0,
+        "weightedDegree": 76
       },
       "status": "new",
       "summary": null,
@@ -17516,6 +18025,11 @@
           "distinctSessions": 33,
           "occurrences": 38,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 33,
+          "occurrences": 38,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17669,6 +18183,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17822,6 +18341,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -17955,6 +18479,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18074,6 +18603,11 @@
           "distinctSessions": 37,
           "occurrences": 49,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 25,
+          "occurrences": 27,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18090,16 +18624,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 38820834,
-        "correctionRate": 0.306,
+        "buildScore": 38491119,
+        "correctionRate": 0.296,
         "crossProject": true,
-        "distinctProjects": 24,
-        "distinctSessions": 37,
-        "frictionMassMs": 38820834,
-        "medianElapsedMs": 158658,
-        "occurrences": 49,
+        "distinctProjects": 14,
+        "distinctSessions": 25,
+        "frictionMassMs": 38491119,
+        "medianElapsedMs": 1425597,
+        "occurrences": 27,
         "retryDepth": 1,
-        "weightedDegree": 125
+        "weightedDegree": 131
       },
       "status": "new",
       "summary": null,
@@ -18190,6 +18724,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18306,6 +18845,11 @@
           "distinctSessions": 23,
           "occurrences": 30,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18319,15 +18863,15 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 215190,
-        "correctionRate": 0.1,
-        "crossProject": true,
-        "distinctProjects": 20,
-        "distinctSessions": 23,
-        "frictionMassMs": 215190,
-        "medianElapsedMs": 7173,
-        "occurrences": 30,
-        "retryDepth": 1,
+        "buildScore": 0,
+        "correctionRate": 0,
+        "crossProject": false,
+        "distinctProjects": 0,
+        "distinctSessions": 0,
+        "frictionMassMs": 0,
+        "medianElapsedMs": 0,
+        "occurrences": 0,
+        "retryDepth": 0,
         "weightedDegree": 60
       },
       "status": "new",
@@ -18404,6 +18948,11 @@
           "distinctSessions": 0,
           "occurrences": 0,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 0,
+          "occurrences": 0,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18458,6 +19007,11 @@
           "distinctSessions": 62,
           "occurrences": 232,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 68,
+          "occurrences": 258,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18475,16 +19029,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 423903,
-        "correctionRate": 0.056,
+        "buildScore": 429857,
+        "correctionRate": 0.054,
         "crossProject": true,
-        "distinctProjects": 21,
-        "distinctSessions": 62,
-        "frictionMassMs": 423903,
-        "medianElapsedMs": 1285,
-        "occurrences": 232,
+        "distinctProjects": 23,
+        "distinctSessions": 68,
+        "frictionMassMs": 429857,
+        "medianElapsedMs": 1248,
+        "occurrences": 258,
         "retryDepth": 1,
-        "weightedDegree": 398
+        "weightedDegree": 446
       },
       "status": "new",
       "summary": null,
@@ -18493,7 +19047,7 @@
       "type": null
     },
     "N060": {
-      "class": "unclassified",
+      "class": "doc",
       "created": "2026-11-30",
       "history": [
         {
@@ -18515,6 +19069,11 @@
           "distinctSessions": 33,
           "occurrences": 57,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 38,
+          "occurrences": 64,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
@@ -18528,16 +19087,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 45315,
-        "correctionRate": 0.105,
+        "buildScore": 50624,
+        "correctionRate": 0.094,
         "crossProject": true,
-        "distinctProjects": 13,
-        "distinctSessions": 33,
-        "frictionMassMs": 45315,
-        "medianElapsedMs": 795,
-        "occurrences": 57,
+        "distinctProjects": 14,
+        "distinctSessions": 38,
+        "frictionMassMs": 50624,
+        "medianElapsedMs": 791,
+        "occurrences": 64,
         "retryDepth": 1,
-        "weightedDegree": 89
+        "weightedDegree": 105
       },
       "status": "new",
       "summary": null,
@@ -18558,11 +19117,17 @@
           "distinctSessions": 37,
           "occurrences": 143,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 45,
+          "occurrences": 238,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
       "motifs": [
         "M26026",
+        "MEFEDF",
         "MFEB8B"
       ],
       "name": null,
@@ -18572,16 +19137,16 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 758563,
-        "correctionRate": 0.175,
+        "buildScore": 1357879,
+        "correctionRate": 0.122,
         "crossProject": true,
-        "distinctProjects": 19,
-        "distinctSessions": 37,
-        "frictionMassMs": 758563,
-        "medianElapsedMs": 7176,
-        "occurrences": 143,
+        "distinctProjects": 23,
+        "distinctSessions": 45,
+        "frictionMassMs": 1357879,
+        "medianElapsedMs": 6575,
+        "occurrences": 238,
         "retryDepth": 1,
-        "weightedDegree": 286
+        "weightedDegree": 342
       },
       "status": "new",
       "summary": null,
@@ -18597,11 +19162,20 @@
           "distinctSessions": 11,
           "occurrences": 56,
           "run": "2026-12-03"
+        },
+        {
+          "distinctSessions": 22,
+          "occurrences": 347,
+          "run": "2026-12-04"
         }
       ],
       "mergedFrom": [],
       "motifs": [
-        "M3ECC5"
+        "M35910",
+        "M3ECC5",
+        "M66E11",
+        "MBAC8E",
+        "MDC08A"
       ],
       "name": null,
       "seed": [
@@ -18611,16 +19185,179 @@
       ],
       "stats": {
         "betweenness": 0,
-        "buildScore": 72016,
+        "buildScore": 754981,
+        "correctionRate": 0.052,
+        "crossProject": true,
+        "distinctProjects": 13,
+        "distinctSessions": 22,
+        "frictionMassMs": 754981,
+        "medianElapsedMs": 1225,
+        "occurrences": 347,
+        "retryDepth": 1,
+        "weightedDegree": 484
+      },
+      "status": "new",
+      "summary": null,
+      "theme": null,
+      "tool": null,
+      "type": null
+    },
+    "N063": {
+      "class": "doc",
+      "created": "2026-12-04",
+      "history": [
+        {
+          "distinctSessions": 18,
+          "occurrences": 240,
+          "run": "2026-12-04"
+        }
+      ],
+      "mergedFrom": [],
+      "motifs": [
+        "M0CAEC",
+        "M182AF",
+        "M4F6C2",
+        "M5D424",
+        "M7557F"
+      ],
+      "name": null,
+      "seed": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(linear)",
+        "Mcp(linear)"
+      ],
+      "stats": {
+        "betweenness": 0,
+        "buildScore": 516466,
+        "correctionRate": 0.046,
+        "crossProject": true,
+        "distinctProjects": 12,
+        "distinctSessions": 18,
+        "frictionMassMs": 516466,
+        "medianElapsedMs": 2135,
+        "occurrences": 240,
+        "retryDepth": 1,
+        "weightedDegree": 224
+      },
+      "status": "new",
+      "summary": null,
+      "theme": null,
+      "tool": null,
+      "type": null
+    },
+    "N064": {
+      "class": "doc",
+      "created": "2026-12-04",
+      "history": [
+        {
+          "distinctSessions": 13,
+          "occurrences": 57,
+          "run": "2026-12-04"
+        }
+      ],
+      "mergedFrom": [],
+      "motifs": [
+        "M8FE31"
+      ],
+      "name": null,
+      "seed": [
+        "Tool(other)",
+        "Tool(other)",
+        "Mcp(other)"
+      ],
+      "stats": {
+        "betweenness": 0,
+        "buildScore": 142044,
+        "correctionRate": 0.035,
+        "crossProject": true,
+        "distinctProjects": 9,
+        "distinctSessions": 13,
+        "frictionMassMs": 142044,
+        "medianElapsedMs": 2492,
+        "occurrences": 57,
+        "retryDepth": 1,
+        "weightedDegree": 114
+      },
+      "status": "new",
+      "summary": null,
+      "theme": null,
+      "tool": null,
+      "type": null
+    },
+    "N065": {
+      "class": "doc",
+      "created": "2026-12-04",
+      "history": [
+        {
+          "distinctSessions": 13,
+          "occurrences": 28,
+          "run": "2026-12-04"
+        }
+      ],
+      "mergedFrom": [],
+      "motifs": [
+        "M84D79"
+      ],
+      "name": null,
+      "seed": [
+        "Read(.md)",
+        "AskUserQuestion",
+        "User",
+        "User",
+        "ToolSearch",
+        "Mcp(slack)"
+      ],
+      "stats": {
+        "betweenness": 0,
+        "buildScore": 34776,
         "correctionRate": 0.071,
         "crossProject": true,
-        "distinctProjects": 8,
-        "distinctSessions": 11,
-        "frictionMassMs": 72016,
-        "medianElapsedMs": 1286,
-        "occurrences": 56,
+        "distinctProjects": 9,
+        "distinctSessions": 13,
+        "frictionMassMs": 34776,
+        "medianElapsedMs": 1242,
+        "occurrences": 28,
         "retryDepth": 1,
-        "weightedDegree": 112
+        "weightedDegree": 0
+      },
+      "status": "new",
+      "summary": null,
+      "theme": null,
+      "tool": null,
+      "type": null
+    },
+    "N066": {
+      "class": "tool",
+      "created": "2026-12-04",
+      "history": [
+        {
+          "distinctSessions": 28,
+          "occurrences": 41,
+          "run": "2026-12-04"
+        }
+      ],
+      "mergedFrom": [],
+      "motifs": [
+        "M21B73"
+      ],
+      "name": null,
+      "seed": [
+        "Bash(other)",
+        "Tool(other)"
+      ],
+      "stats": {
+        "betweenness": 0,
+        "buildScore": 349402,
+        "correctionRate": 0.317,
+        "crossProject": true,
+        "distinctProjects": 18,
+        "distinctSessions": 28,
+        "frictionMassMs": 349402,
+        "medianElapsedMs": 8522,
+        "occurrences": 41,
+        "retryDepth": 1,
+        "weightedDegree": 82
       },
       "status": "new",
       "summary": null,
@@ -18640,7 +19377,7 @@
     ],
     "run": "2026-09-14"
   },
-  "run": "2026-12-03",
+  "run": "2026-12-04",
   "runs": [
     {
       "run": "2026-09-14",
@@ -18745,6 +19482,10 @@
     {
       "run": "2026-12-03",
       "sessions": 542
+    },
+    {
+      "run": "2026-12-04",
+      "sessions": 559
     }
   ],
   "similarity": [
@@ -18819,14 +19560,14 @@
       "weight": 0.455
     },
     {
+      "a": "N035",
+      "b": "N065",
+      "weight": 0.455
+    },
+    {
       "a": "N020",
       "b": "N050",
       "weight": 0.444
-    },
-    {
-      "a": "N003",
-      "b": "N009",
-      "weight": 0.429
     },
     {
       "a": "N003",
@@ -18861,41 +19602,6 @@
     {
       "a": "N005",
       "b": "N058",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N019",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N023",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N028",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N029",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N037",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N055",
-      "weight": 0.429
-    },
-    {
-      "a": "N009",
-      "b": "N056",
       "weight": 0.429
     },
     {
@@ -19100,11 +19806,6 @@
     },
     {
       "a": "N002",
-      "b": "N009",
-      "weight": 0.385
-    },
-    {
-      "a": "N002",
       "b": "N011",
       "weight": 0.385
     },
@@ -19125,11 +19826,6 @@
     },
     {
       "a": "N004",
-      "b": "N009",
-      "weight": 0.385
-    },
-    {
-      "a": "N004",
       "b": "N019",
       "weight": 0.385
     },
@@ -19142,6 +19838,56 @@
       "a": "N004",
       "b": "N055",
       "weight": 0.385
+    },
+    {
+      "a": "N002",
+      "b": "N009",
+      "weight": 0.333
+    },
+    {
+      "a": "N003",
+      "b": "N009",
+      "weight": 0.333
+    },
+    {
+      "a": "N004",
+      "b": "N009",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N019",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N023",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N028",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N029",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N037",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N055",
+      "weight": 0.333
+    },
+    {
+      "a": "N009",
+      "b": "N056",
+      "weight": 0.333
     },
     {
       "a": "N011",
@@ -19184,6 +19930,11 @@
       "weight": 0.333
     },
     {
+      "a": "N014",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
       "a": "N016",
       "b": "N022",
       "weight": 0.333
@@ -19201,6 +19952,11 @@
     {
       "a": "N016",
       "b": "N049",
+      "weight": 0.333
+    },
+    {
+      "a": "N016",
+      "b": "N066",
       "weight": 0.333
     },
     {
@@ -19239,6 +19995,16 @@
       "weight": 0.333
     },
     {
+      "a": "N022",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
+      "a": "N024",
+      "b": "N065",
+      "weight": 0.333
+    },
+    {
       "a": "N029",
       "b": "N035",
       "weight": 0.333
@@ -19251,6 +20017,11 @@
     {
       "a": "N034",
       "b": "N048",
+      "weight": 0.333
+    },
+    {
+      "a": "N034",
+      "b": "N066",
       "weight": 0.333
     },
     {
@@ -19296,6 +20067,26 @@
     {
       "a": "N041",
       "b": "N062",
+      "weight": 0.333
+    },
+    {
+      "a": "N041",
+      "b": "N063",
+      "weight": 0.333
+    },
+    {
+      "a": "N041",
+      "b": "N064",
+      "weight": 0.333
+    },
+    {
+      "a": "N041",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
+      "a": "N042",
+      "b": "N065",
       "weight": 0.333
     },
     {
@@ -19354,6 +20145,11 @@
       "weight": 0.333
     },
     {
+      "a": "N048",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
       "a": "N049",
       "b": "N051",
       "weight": 0.333
@@ -19394,6 +20190,11 @@
       "weight": 0.333
     },
     {
+      "a": "N059",
+      "b": "N063",
+      "weight": 0.333
+    },
+    {
       "a": "N060",
       "b": "N062",
       "weight": 0.333
@@ -19401,6 +20202,51 @@
     {
       "a": "N061",
       "b": "N062",
+      "weight": 0.333
+    },
+    {
+      "a": "N061",
+      "b": "N063",
+      "weight": 0.333
+    },
+    {
+      "a": "N061",
+      "b": "N064",
+      "weight": 0.333
+    },
+    {
+      "a": "N061",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
+      "a": "N062",
+      "b": "N063",
+      "weight": 0.333
+    },
+    {
+      "a": "N062",
+      "b": "N064",
+      "weight": 0.333
+    },
+    {
+      "a": "N062",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
+      "a": "N063",
+      "b": "N064",
+      "weight": 0.333
+    },
+    {
+      "a": "N063",
+      "b": "N066",
+      "weight": 0.333
+    },
+    {
+      "a": "N064",
+      "b": "N066",
       "weight": 0.333
     },
     {
@@ -19416,6 +20262,11 @@
     {
       "a": "N002",
       "b": "N061",
+      "weight": 0.308
+    },
+    {
+      "a": "N002",
+      "b": "N066",
       "weight": 0.308
     },
     {
@@ -19499,51 +20350,6 @@
       "weight": 0.286
     },
     {
-      "a": "N009",
-      "b": "N014",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N016",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N022",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N034",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N043",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N044",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N048",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N052",
-      "weight": 0.286
-    },
-    {
-      "a": "N009",
-      "b": "N061",
-      "weight": 0.286
-    },
-    {
       "a": "N010",
       "b": "N014",
       "weight": 0.286
@@ -19581,6 +20387,21 @@
     {
       "a": "N011",
       "b": "N062",
+      "weight": 0.286
+    },
+    {
+      "a": "N011",
+      "b": "N063",
+      "weight": 0.286
+    },
+    {
+      "a": "N011",
+      "b": "N064",
+      "weight": 0.286
+    },
+    {
+      "a": "N011",
+      "b": "N066",
       "weight": 0.286
     },
     {
@@ -19744,6 +20565,11 @@
       "weight": 0.286
     },
     {
+      "a": "N023",
+      "b": "N066",
+      "weight": 0.286
+    },
+    {
       "a": "N028",
       "b": "N043",
       "weight": 0.286
@@ -19779,6 +20605,11 @@
       "weight": 0.286
     },
     {
+      "a": "N029",
+      "b": "N066",
+      "weight": 0.286
+    },
+    {
       "a": "N030",
       "b": "N047",
       "weight": 0.286
@@ -19801,6 +20632,21 @@
     {
       "a": "N030",
       "b": "N062",
+      "weight": 0.286
+    },
+    {
+      "a": "N030",
+      "b": "N063",
+      "weight": 0.286
+    },
+    {
+      "a": "N030",
+      "b": "N064",
+      "weight": 0.286
+    },
+    {
+      "a": "N030",
+      "b": "N066",
       "weight": 0.286
     },
     {
@@ -19849,6 +20695,11 @@
       "weight": 0.286
     },
     {
+      "a": "N040",
+      "b": "N064",
+      "weight": 0.286
+    },
+    {
       "a": "N041",
       "b": "N045",
       "weight": 0.286
@@ -19881,6 +20732,11 @@
     {
       "a": "N045",
       "b": "N051",
+      "weight": 0.286
+    },
+    {
+      "a": "N045",
+      "b": "N064",
       "weight": 0.286
     },
     {
@@ -19919,8 +20775,18 @@
       "weight": 0.286
     },
     {
-      "a": "N009",
-      "b": "N020",
+      "a": "N055",
+      "b": "N063",
+      "weight": 0.286
+    },
+    {
+      "a": "N056",
+      "b": "N066",
+      "weight": 0.286
+    },
+    {
+      "a": "N013",
+      "b": "N065",
       "weight": 0.273
     },
     {
@@ -19936,6 +20802,26 @@
     {
       "a": "N020",
       "b": "N056",
+      "weight": 0.273
+    },
+    {
+      "a": "N030",
+      "b": "N065",
+      "weight": 0.273
+    },
+    {
+      "a": "N040",
+      "b": "N065",
+      "weight": 0.273
+    },
+    {
+      "a": "N045",
+      "b": "N065",
+      "weight": 0.273
+    },
+    {
+      "a": "N058",
+      "b": "N065",
       "weight": 0.273
     },
     {
@@ -20040,11 +20926,6 @@
     },
     {
       "a": "N006",
-      "b": "N009",
-      "weight": 0.238
-    },
-    {
-      "a": "N006",
       "b": "N010",
       "weight": 0.238
     },
@@ -20061,11 +20942,6 @@
     {
       "a": "N001",
       "b": "N005",
-      "weight": 0.231
-    },
-    {
-      "a": "N001",
-      "b": "N009",
       "weight": 0.231
     },
     {
@@ -20124,6 +21000,11 @@
       "weight": 0.231
     },
     {
+      "a": "N009",
+      "b": "N020",
+      "weight": 0.231
+    },
+    {
       "a": "N003",
       "b": "N007",
       "weight": 0.222
@@ -20135,7 +21016,52 @@
     },
     {
       "a": "N009",
-      "b": "N017",
+      "b": "N014",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N016",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N022",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N034",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N043",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N044",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N048",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N052",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N061",
+      "weight": 0.222
+    },
+    {
+      "a": "N009",
+      "b": "N066",
       "weight": 0.222
     },
     {
@@ -20192,6 +21118,16 @@
       "a": "N035",
       "b": "N062",
       "weight": 0.222
+    },
+    {
+      "a": "N006",
+      "b": "N009",
+      "weight": 0.217
+    },
+    {
+      "a": "N001",
+      "b": "N009",
+      "weight": 0.2
     },
     {
       "a": "N001",
@@ -20654,6 +21590,11 @@
       "weight": 0.182
     },
     {
+      "a": "N009",
+      "b": "N017",
+      "weight": 0.182
+    },
+    {
       "a": "N014",
       "b": "N020",
       "weight": 0.182
@@ -20661,6 +21602,11 @@
     {
       "a": "N016",
       "b": "N020",
+      "weight": 0.182
+    },
+    {
+      "a": "N018",
+      "b": "N065",
       "weight": 0.182
     },
     {
@@ -20694,6 +21640,56 @@
       "weight": 0.182
     },
     {
+      "a": "N020",
+      "b": "N066",
+      "weight": 0.182
+    },
+    {
+      "a": "N034",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N041",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N047",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N048",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N051",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N059",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N060",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N062",
+      "b": "N065",
+      "weight": 0.182
+    },
+    {
+      "a": "N001",
+      "b": "N065",
+      "weight": 0.176
+    },
+    {
       "a": "N002",
       "b": "N035",
       "weight": 0.176
@@ -20716,6 +21712,11 @@
     {
       "a": "N004",
       "b": "N020",
+      "weight": 0.158
+    },
+    {
+      "a": "N004",
+      "b": "N065",
       "weight": 0.158
     },
     {
@@ -20766,6 +21767,11 @@
     {
       "a": "N001",
       "b": "N061",
+      "weight": 0.154
+    },
+    {
+      "a": "N001",
+      "b": "N063",
       "weight": 0.154
     },
     {
@@ -20910,11 +21916,6 @@
     },
     {
       "a": "N008",
-      "b": "N009",
-      "weight": 0.143
-    },
-    {
-      "a": "N008",
       "b": "N010",
       "weight": 0.143
     },
@@ -20981,61 +21982,6 @@
     {
       "a": "N008",
       "b": "N058",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N012",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N015",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N021",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N024",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N025",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N032",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N036",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N038",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N042",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N046",
-      "weight": 0.143
-    },
-    {
-      "a": "N009",
-      "b": "N054",
       "weight": 0.143
     },
     {
@@ -21839,6 +22785,16 @@
       "weight": 0.133
     },
     {
+      "a": "N002",
+      "b": "N063",
+      "weight": 0.133
+    },
+    {
+      "a": "N002",
+      "b": "N064",
+      "weight": 0.133
+    },
+    {
       "a": "N004",
       "b": "N014",
       "weight": 0.133
@@ -21901,6 +22857,16 @@
     {
       "a": "N004",
       "b": "N061",
+      "weight": 0.133
+    },
+    {
+      "a": "N004",
+      "b": "N063",
+      "weight": 0.133
+    },
+    {
+      "a": "N004",
+      "b": "N066",
       "weight": 0.133
     },
     {
@@ -21995,11 +22961,6 @@
     },
     {
       "a": "N005",
-      "b": "N009",
-      "weight": 0.111
-    },
-    {
-      "a": "N005",
       "b": "N010",
       "weight": 0.111
     },
@@ -22060,42 +23021,67 @@
     },
     {
       "a": "N008",
+      "b": "N009",
+      "weight": 0.111
+    },
+    {
+      "a": "N008",
       "b": "N035",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N010",
+      "b": "N012",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N011",
+      "b": "N015",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N013",
+      "b": "N021",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N030",
+      "b": "N024",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N040",
+      "b": "N025",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N045",
+      "b": "N032",
       "weight": 0.111
     },
     {
       "a": "N009",
-      "b": "N058",
+      "b": "N036",
+      "weight": 0.111
+    },
+    {
+      "a": "N009",
+      "b": "N038",
+      "weight": 0.111
+    },
+    {
+      "a": "N009",
+      "b": "N042",
+      "weight": 0.111
+    },
+    {
+      "a": "N009",
+      "b": "N046",
+      "weight": 0.111
+    },
+    {
+      "a": "N009",
+      "b": "N054",
       "weight": 0.111
     },
     {
@@ -22485,6 +23471,11 @@
     },
     {
       "a": "N005",
+      "b": "N009",
+      "weight": 0.091
+    },
+    {
+      "a": "N005",
       "b": "N035",
       "weight": 0.091
     },
@@ -22494,8 +23485,43 @@
       "weight": 0.091
     },
     {
+      "a": "N008",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
       "a": "N009",
-      "b": "N035",
+      "b": "N010",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N011",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N013",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N030",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N040",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N045",
+      "weight": 0.091
+    },
+    {
+      "a": "N009",
+      "b": "N058",
       "weight": 0.091
     },
     {
@@ -22509,8 +23535,18 @@
       "weight": 0.091
     },
     {
+      "a": "N012",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
       "a": "N015",
       "b": "N020",
+      "weight": 0.091
+    },
+    {
+      "a": "N015",
+      "b": "N065",
       "weight": 0.091
     },
     {
@@ -22559,13 +23595,28 @@
       "weight": 0.091
     },
     {
+      "a": "N021",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
       "a": "N023",
       "b": "N035",
       "weight": 0.091
     },
     {
+      "a": "N025",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
       "a": "N028",
       "b": "N035",
+      "weight": 0.091
+    },
+    {
+      "a": "N032",
+      "b": "N065",
       "weight": 0.091
     },
     {
@@ -22576,6 +23627,26 @@
     {
       "a": "N035",
       "b": "N056",
+      "weight": 0.091
+    },
+    {
+      "a": "N036",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
+      "a": "N038",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
+      "a": "N046",
+      "b": "N065",
+      "weight": 0.091
+    },
+    {
+      "a": "N054",
+      "b": "N065",
       "weight": 0.091
     },
     {
@@ -22611,6 +23682,11 @@
     {
       "a": "N006",
       "b": "N061",
+      "weight": 0.087
+    },
+    {
+      "a": "N006",
+      "b": "N066",
       "weight": 0.087
     },
     {
@@ -22679,8 +23755,23 @@
       "weight": 0.077
     },
     {
+      "a": "N003",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
       "a": "N005",
       "b": "N020",
+      "weight": 0.077
+    },
+    {
+      "a": "N005",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N009",
+      "b": "N035",
       "weight": 0.077
     },
     {
@@ -22689,8 +23780,18 @@
       "weight": 0.077
     },
     {
+      "a": "N010",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
       "a": "N011",
       "b": "N020",
+      "weight": 0.077
+    },
+    {
+      "a": "N011",
+      "b": "N065",
       "weight": 0.077
     },
     {
@@ -22701,6 +23802,11 @@
     {
       "a": "N019",
       "b": "N020",
+      "weight": 0.077
+    },
+    {
+      "a": "N019",
+      "b": "N065",
       "weight": 0.077
     },
     {
@@ -22736,6 +23842,36 @@
     {
       "a": "N020",
       "b": "N058",
+      "weight": 0.077
+    },
+    {
+      "a": "N023",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N028",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N029",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N037",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N055",
+      "b": "N065",
+      "weight": 0.077
+    },
+    {
+      "a": "N056",
+      "b": "N065",
       "weight": 0.077
     },
     {
@@ -22864,6 +24000,11 @@
       "weight": 0.067
     },
     {
+      "a": "N009",
+      "b": "N065",
+      "weight": 0.067
+    },
+    {
       "a": "N020",
       "b": "N035",
       "weight": 0.067
@@ -22904,9 +24045,19 @@
       "weight": 0.059
     },
     {
+      "a": "N020",
+      "b": "N065",
+      "weight": 0.059
+    },
+    {
       "a": "N001",
       "b": "N020",
       "weight": 0.053
+    },
+    {
+      "a": "N002",
+      "b": "N065",
+      "weight": 0.048
     },
     {
       "a": "N006",
@@ -22992,6 +24143,11 @@
       "a": "N006",
       "b": "N035",
       "weight": 0.037
+    },
+    {
+      "a": "N006",
+      "b": "N065",
+      "weight": 0.034
     }
   ],
   "unassigned": [],
